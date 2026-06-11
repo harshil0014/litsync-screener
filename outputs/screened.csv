@@ -1,0 +1,1000 @@
+Title,Decision,Reason
+Assessing Probability Rating Performance for Large Language Models in Systematic Literature Review Automation,KEEP,Directly evaluates LLMs for systematic review automation.
+Leveraging Artificial Intelligence and Large Language Models for Enhanced Teaching and Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Large Language Model (LLM) based Question and Answering System (QAS): A systematic literature review,MAYBE,Studies large language models but NOT specifically for literature review automation.
+"From Pixels to Paragraphs: Extraction of Text from Medical Reports using LLMs, Systematic Literature Review",KEEP,Directly evaluates LLMs for systematic review automation.
+"Unveiling the Potential of Artificial Intelligence in Cooperative, Connected, and Automated Mobility (CCAM) Solutions: A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+Application of Large Language Models in Cybersecurity: A Systematic Literature Review,REJECT,Does not provide direct evidence for the use of large language models in automating systematic literature reviews.
+Toward the Conduction of Automated Systematic Literature Reviews: The Role of Large Language Models,KEEP,Directly evaluates LLMs for systematic review automation.
+AI-Driven Approaches for Optimising Data Governance in Large Enterprises: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Integrating Artificial Intelligence in Language Education: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Towards the Integration of Large Language Models into the Software Development Life Cycle: A Systematic Literature Review,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Cal-X: Enhancing Systematic Review Screening with LLMs and Next-Token Likelihood Calibration,KEEP,"Directly evaluates LLMs for systematic review automation and introduces CAL-X, an algorithm that employs LLMs for initial binary classification of candidate studies followed by reclassification to optimize sensitivity."
+Systematic Literature Review: Deep Learning and Machine Learning Analysis for Batik Peranakan Tionghoa Datasets,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Large Language Model Applications in Industry,KEEP,Studies large language models specifically for applications in industry and mentions the potential for automation of systematic literature reviews through identification of use cases.
+Large Language Models for Title/Abstract Screening in Systematic Literature Reviews: A Case Study in Precision Livestock Farming,KEEP,Directly evaluates LLMs for systematic review automation in the context of title/abstract screening for precision livestock farming costbenefit analyses.
+A Systematic Literature Review on Agile Requirements Engineering and Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Screening Automation for Systematic Reviews: A 5-Tier Prompting Approach Meeting Cochrane’s Sensitivity Requirement,KEEP,Directly evaluates LLMs for systematic review automation.
+Implementation of a research assistant for literature review with Large Language Models,KEEP,Directly evaluates LLMs for systematic literature review automation.
+The Rise of Cognitive SOCs: A Systematic Literature Review on AI Approaches,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Mapping Trends of Machine Learning in Digital Service Management: Bibliometric and Systematic Literature Review,REJECT,Does not provide direct evidence on the use of large language models for automating systematic literature reviews.
+A Systematic Review on Explainable AI for Spatial Classification of Digital Readiness in Secondary Schools,REJECT,Does not provide evidence relevant to the research question.
+Important Roles of Artificial Intelligence Continuous Glucose Monitoring: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review on General-Use Handwritten Document Processing Using OCR and LLM in Mobile Application,REJECT,Does not provide evidence relevant to the research question on automating systematic literature reviews.
+Can AI be a Scholar? A Systematic Review on the Role of Generative AI in Systematic Literature Reviews,KEEP,Directly evaluates LLMs for systematic review automation and provides insights into their use in different phases of SLRs.
+Towards Explainable AI in Agentic Retrieval-Augmented Generation: A Systematic Review,REJECT,Does not provide direct evidence for large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Hallucinations in Large Language Models,REJECT,Does not provide evidence relevant to the research question about automating systematic literature reviews using large language models.
+Advancing Academic Research through Artificial Intelligence Driven Innovation and Gen AI Application,MAYBE,Studies large language models but NOT specifically for literature review automation.
+"Artificial Intelligence for Speech Classification and Enhancement of Speech and Language Disorders: Techniques, Applications, and Future Directions",REJECT,Does not provide evidence relevant to the research question.
+Generative AI in Intrusion Detection Systems for Internet of Things: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Literature Review on Application of Artificial Intelligence in Cancer Detection Using Image Processing,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Bridging Visual and Linguistic Intelligence for Chest X-rays: A Comprehensive Review of ViTs and LLM Synergies,REJECT,Does not provide evidence relevant to the research question.
+A Decade of Progress: A Systematic Literature Review on the Integration of AI in Software Engineering Phases and Activities (2013-2023),REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+The Impact of Generative AI and Large Language Models on Telemedicine Diagnostics: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence Methods in Software Refactoring: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+AI-Based Method for Thyroid Cancer in Histopathology Imaging: Insights and Challenges,REJECT,Does not provide evidence relevant to the research question.
+Revolutionizing Literature Search: AI vs. Traditional Methods in Digital Divide Literature Screening and Reviewing,KEEP,"Evaluates AI-driven approaches, including those that may involve large language models, for literature screening and review processes."
+A Systematic Review of Explainable AI Techniques for Biomarker Identification in Lung Cancer Detection: Methodological Trends and Regional Gaps,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Artificial Intelligence in Internal Disease Diagnosis: a Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models aiding in systematic literature reviews.
+An Overview On Large Language Models Across Key Domains: A Systematic Review,REJECT,Does not specifically address literature review automation.
+Systematic Literature Review of Explainable LLM-Powered ChatOps for CI/CD Pipeline Diagnostics and Developer Support,MAYBE,Studies LLMs but not specifically for literature review automation.
+Towards Ethical Artificial Intelligence: A Review of XAI Methods in Healthcare,REJECT,Does not provide evidence relevant to the research question.
+AI and ML Applications in Supply Chain Management Field: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Can Machine Learning Support the Selection of Studies for Systematic Literature Review Updates?,REJECT,Does not provide evidence relevant to the research question as it does not specifically use large language models.
+SESR-Eval: Dataset for Evaluating LLMs in the Title-Abstract Screening of Systematic Reviews,KEEP,Directly evaluates LLMs for systematic review automation.
+Digital Transformation of Education: The Role of Artificial Intelligence (AI) in Improving Learning Quality – Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Towards Wheat Rust Disease Classification using Different Machine Learning Approaches: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review on Machine Learning (ML) and Artificial Intelligence (AI) in Understanding and Assessing Women's Health,REJECT,Does not provide evidence relevant to the research question.
+Survey of the Performance of Classification Algorithms on Heart Disease Datasets: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+LLMs on the Rise: Neuro-Symbolic AI for Knowledge Graph Construction in Manufacturing: Systematic Literature Review,KEEP,"Directly studies and evaluates neuro-symbolic AI and LLMs in knowledge graph construction, which is relevant to systematic literature review automation."
+Cyber Threat Detection and Mitigation on Social Media Using Large Language Models (LLMs): A Systematic Review,KEEP,"Evaluates the application of Large Language Models (LLMs) in threat detection and mitigation within social media contexts, which includes a systematic review component."
+Artificial Intelligence Applications for Resilience in Manufacturing — A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Systematic Review of Large Language Models and Future Directions,REJECT,Does not specifically evaluate LLMs for literature review automation or systematic review automation.
+AI-Driven Personalized Privacy Assistants: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Exploring the Role and Practice of Implementation Artificial Intelligence (AI) in ERP Systems: A Bibliometric and Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Understanding and Mitigating Hallucinations in Large Language Models: Insights from a Systematic Literature Review,REJECT,Does not provide evidence specifically on large language models helping automate systematic literature reviews.
+Efficient Citation Screening by Weak Classifier Ensemble*,KEEP,Directly evaluates LLMs for citation screening and systematic review automation.
+Artificial Intelligence for Fault Detection in Smart Grid: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Efficacy of Large Language Models for Systematic Reviews,KEEP,Directly evaluates LLMs for systematic review automation.
+Feature selection analysis of systematic review citation screening algorithm,REJECT,Does not provide evidence specific to large language models or their use in automating systematic literature reviews.
+Exploring Large Language Models in Gamified Environments: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Machine Learning Based Classification and Prediction Models for Grains (Maize),REJECT,Does not provide evidence relevant to the research question.
+A Review on Machine Learning Approach for Early Type 2 Diabetes Detection,REJECT,Does not provide evidence relevant to the research question.
+Integrating Computer Vision & Machine Learning for Townscape Assessment: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Text Classification for Edentulous and Comorbids Disease Systematic Literature Review based on Machine Learning Algorithm,REJECT,Does not specifically address large language models or their application in literature review automation.
+Expanding AI’s Role in Healthcare Applications: A Systematic Review of Emotional and Cognitive Analysis Techniques,REJECT,Does not provide evidence relevant to the research question.
+Enhancing Systematic Literature Reviews: Evaluating the Performance of LLM-Based Tools Across Key Systematic Literature Review Stages,KEEP,Directly evaluates LLMs for systematic review automation across key stages of SLRs.
+AI-Driven Adaptive Control System for Soft Robotics: Bridging Perception and Actuation in Dynamic Environments,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Machine Learning and Deep Learning Approaches for Credit Card Fraud Detection,REJECT,Does not provide evidence relevant to the research question.
+A Tri-Level Semantic and LLM-Assisted Methodology for Systematic Literature Reviews (TriSem-LLM),KEEP,Directly evaluates LLMs for systematic review automation.
+Adversarial Attacks and Defenses on Large Language Models: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Hybrid AI-Driven Decision Model for Test Automation in Agile Software Development,REJECT,Does not provide evidence relevant to the research question.
+The Impact of Integrating Artificial Intelligence Techniques Into Data Fusion for Wireless Sensor Networks: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+The Impact of Artificial Intelligence and Blockchain on Six Sigma: A Systematic Literature Review of the Evidence and Implications,REJECT,Does not provide evidence relevant to the research question about large language models aiding in systematic literature reviews.
+Revolutionizing Drug Discovery: A Systematic Review of AI and Machine Learning Application,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Beyond Automation: A Systematic Review of AI Teaching Methodologies and a Framework for Human–AI Synergy in Higher Education,REJECT,Does not provide evidence relevant to the research question.
+What Can Large Language Models Do in Zero-Shot Stance Detection: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Applications of Large Language Models in Breast Cancer Diagnosis : A Comprehensive Review of Techniques and Outcomes,REJECT,Does not provide evidence relevant to the research question.
+Leveraging the Potential of Generative AI to Accelerate Systematic Literature Reviews: An Example in the Area of Educational Technology,KEEP,Directly evaluates LLMs for systematic review automation.
+Systematic Literature Review: Impact of AI Implementation in Financial Management,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"A Systematic Review of Large Language Models in Programming Learning: Applications, Effects, and Future Directions",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Empirical Research Status of Generative AI in K-12 Education: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of Fine-tuning Approaches for Large Language Models in the Context of Sinhala,REJECT,Does not provide evidence relevant to the research question on automating systematic literature reviews with large language models.
+Chatbots-based Systematic Review for Student Learning and Engagement with LLMs,REJECT,Does not provide evidence relevant to the research question regarding literature review automation.
+The application of artificial intelligence on different types of literature reviews - A comparative study,MAYBE,Studies AI applications but does not specifically focus on large language models for literature review automation.
+Application of Explainable Artificial Intelligence in Fintech,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review: Machine Learning Prediction Model for Covid-19 Spreading,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"Artificial Intelligence for Drone Forensics: A Systematic Review of Techniques, Challenges, and Research Roadmap",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+AI-Powered Service-Based ADAS Systems: A Preliminary Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review of Prompt Injection Attacks on Large Language Models: Trends, Taxonomy, Evaluation, Defenses, and Opportunities",PARSE_ERROR,"{""REJECT""}"
+The Impact of Artificial Intelligence Tools on the Competitive Intelligence Process: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Systematic Literature Review: Identification of Regional Dialects Using Speech Feature Extraction Techniques,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+From Automation to Validation: Assessing Human–LLM Agreement in Systematic Reviews of Venture Capital Investment Strategies,KEEP,Directly evaluates LLMs for systematic review automation.
+From Traditional Algorithms to Large Language Models: Evolution of AI in Financial Market Prediction,REJECT,Does not provide evidence relevant to the research question.
+Melanoma Skin Cancer Classification using Machine Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Bibliometric Landscape of Text and Document Classification Research in Natural Language Processing,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of Trends in Digital Marketing Communication,KEEP,"Evaluates prior research using algorithmic methods based on machine learning and natural language processing (NLP), which can be related to literature review automation."
+"A Systematic Literature Review on AI Safety: Identifying Trends, Challenges, and Future Directions",REJECT,No reason provided.
+A Systematic Literature Review on Sound Event Detection and Classification,REJECT,Does not provide evidence relevant to the research question.
+Integration of AI in the SupplyChain: Systematic literature review on WOS,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"A Systematic Literature Review of Artificial Intelligence in the Healthcare Sector: Benefits, Challenges, Methodologies, and Functionalities",REJECT,Does not provide evidence relevant to the research question.
+Implementing Explainable AI to Enhance Business Decision Making & Bridging the Trust Gap,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Machine Learning Approaches for Migrating Monolithic Systems to Microservices,REJECT,Does not provide evidence relevant to the research question.
+Comparative Analysis of Benchmarks in Machine Learning and Deep Learning,REJECT,Does not provide evidence relevant to the research question.
+Agent-Based Hybrid AI Models and Technologies: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Empowering Educators Through Large Language Models: A Systematic Review,REJECT,Does not provide evidence specifically for literature review automation.
+Artificial Intelligence in Cosmetic Dermatology: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Reference Model for Empirically Comparing LLMs with Humans,MAYBE,Studies large language models but not specifically for literature review automation.
+"AI Technologies and Economic Transformation: A Systematic Review Comparing Machine Learning, Deep Learning, and Generative Models",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Driver Behavior Classification: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Application of Infrared Thermography and Artificial Intelligence in Healthcare: A Systematic Review of Over a Decade (2013–2024),REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+XAI Unveiled: Revealing the Potential of Explainable AI in Medicine: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Artificial Intelligence (AI) in Economics and Business-Related Research with Data Envelopment Analysis (DEA) Application: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+AI-Driven Synergy in Social Media and Information Systems Integration: Insights from a Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Large Language Models in Software Documentation and Modeling: A Literature Review and Findings,REJECT,Does not provide evidence relevant to the research question about automating systematic literature reviews.
+Bringing Two Worlds Together: The Convergence of Large Language Models and Knowledge Graphs,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Challenges in Data Engineering for Generative AI Applications: Analysis of Data Extraction from SEC 10-K Filings,REJECT,Does not provide evidence relevant to the research question.
+"Artificial Intelligence in Business: A Systematic Review of Applications in Leadership, Sales, and Management",REJECT,Does not provide evidence relevant to the research question.
+Some Optimization Problems in Large Language Models,REJECT,Does not provide evidence relevant to the research question.
+The Impact of Group Awareness Tools on Students' Learning Engagement from the Perspective of CSCL——A Systematic Literature Review Based on Empirical Research (2000-2024),REJECT,Does not provide evidence relevant to the research question about large language models aiding in systematic literature reviews.
+Active Learning Models for Systematic Literature Review: A Railway Drainage Case,REJECT,Does not provide evidence relevant to the research question as it does not involve large language models.
+Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation,KEEP,Directly evaluates LLMs for literature review automation.
+A Systematic Review on Cotton Plant Disease Detection & Classification Using Machine & Deep Learning Approach,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Machine Learning for Genetic Disease Prediction: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence in the Financial Industry: A Review,REJECT,Does not provide evidence relevant to the research question.
+From Traditional to Deep Learning Methods for Baby Cry Audio Signal Classification: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Cyber Security's Silver Bullet - A Systematic Literature Review of AI-Powered Security,REJECT,Does not provide evidence relevant to the use of large language models for literature review automation.
+Applications of Artificial Intelligence in Consent Management,REJECT,Does not provide evidence relevant to the research question.
+"Analysis of Current Applications of Artificial Intelligence in Cardiology Diagnosis with Focus on Explainable AI, Holter Monitoring and Blood Biomarkers",REJECT,Does not provide evidence relevant to the research question.
+Time-Series Large Language Models: A Systematic Review of State-of-the-Art,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"Knowledge Distillation for Financial Large Language Models: A Systematic Review of Strategies, Applications, and Evaluation",REJECT,Does not provide evidence relevant to the research question.
+Exploring Machine Learning Approaches for Predicting Student Performance in E-Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Application for Classification of Rice Varieties: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Last-Mile Delivery: Analyzing Current Situations and Identifying Research Gaps for Future Perspectives,REJECT,Does not provide evidence relevant to the research question.
+Advances in Machine Learning-Driven Heart Disease Prediction: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review of Text Feature Extraction,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"Enhancing Chronic Heart Failure Monitoring, Prevention, and Management With IoT and AI: A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Machine Learning in Learning Analytics Dashboards: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+"ESG Score Prediction Using Machine Learning, Gap Analysis",REJECT,Does not provide evidence relevant to the research question.
+Retrieval-Augmented LLMs for ETD Subject Classification,MAYBE,Studies large language models but NOT specifically for literature review automation.
+AI-Driven Literature Mining for Intelligent Synthesis Design,KEEP,Directly applies large language models for literature review automation through an automated framework.
+Empowering Text Classification with Agentic AI: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review of Hybrid Metaheuristic Algorithms for Feature Selection in Classification Tasks,REJECT,Does not provide evidence relevant to the research question.
+Metamorphic Testing of Large Language Models for Natural Language Processing,REJECT,Does not provide evidence relevant to the research question.
+"Leveraging Fine-Tuned LLMs, RAG and ReACT for Enhanced Academic Document Analysis and Automated Research Proposal Generation",KEEP,Directly evaluates LLMs for systematic review automation within academic domains.
+Implementation of Artificial Intelligence on Air Traffic Control - A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+Systematic literature review on malware detection using Explainable Machine Learning (XAI),REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence in Early Common Cancer Diagnosis: a Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+LLMs for Autism Treatment: Current Trends and Emerging Strategies,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Forensic and Technological Perspective: AI-Powered Domestic Violence Hotlines,REJECT,Does not provide evidence relevant to the research question.
+The Influence of AI Implementation on User Experience in E-Commerce Applications: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Artificial Intelligence in Education: Navigating Opportunities, Overcoming Challenges, and Shaping the Future",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Explainable Artificial Intelligence Paradigm in Cardiovascular Plaque Tissue Characterization and Classification for Risk Prediction,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Current Machine Learning Approaches for Detecting GNSS Spoofing Attacks,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning Approaches to Code Similarity Measurement: A Systematic Review,REJECT,No reason provided.
+Data-Driven Learning Analytics and Artificial Intelligence in Higher Education: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Labor Market Prediction Using Machine Learning Methods: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+AI-Driven Optimization in UX Processes: a Systematic Review and the AI-DO-UX Framework,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Enhancing Research on Engineering Education: Empowering Research Skills through Generative Artificial Intelligence for Systematic Literature Reviews,KEEP,"Studies AI tools, including potential large language models, for enhancing scientific documentary analysis in the context of Systematic Literature Reviews."
+The Implementation of Artificial Intelligence for Online Review: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question on large language models helping automate systematic literature reviews.
+Transforming Healthcare through Generative and Agentic AI: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Chapter 13 Leveraging Artificial Intelligence for Enhanced Risk Management in Banking: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Prioritized Cross-Model Verification System for Hallucination Detection in Black-Box Large Language Models,REJECT,Does not provide evidence relevant to the research question.
+The Role of Artificial Intelligence in Future Rehabilitation Services: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Enhancing Cancer Prediction: Investigating ACO-Based Feature Selection with Logistic Regression, XGBoost, and LightGBM",REJECT,Does not provide evidence relevant to the research question.
+A Systematic Survey on Artificial Intelligence Based Gesture Centric Behavioral Profiling and Risk Prediction Among Autistic Children,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"Machine Learning Applications in Manufacturing—Challenges, Trends, and Future Directions",REJECT,Does not provide evidence relevant to the research question.
+Explainable Artificial Intelligence Techniques for Software Development Lifecycle: A Phase-specific Survey,REJECT,Does not provide evidence relevant to the research question.
+Analysis of Natural Language Processing Techniques and Tools for Requirements Elicitation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Effectiveness of Artificial Intelligence in Automation Testing in Software Development Cycle,REJECT,Does not provide evidence relevant to the research question.
+Linking Supply Chain Resilience to Artificial Intelligence: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Review of Artificial Intelligence Techniques Datasets and Weaknesses in Finance Cybersecurity,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Framework For Sequence Classification in Medical Diagnostics using Machine Learning Techniques: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Systematic Review of Artificial Intelligence Techniques Datasets and Weaknesses in Finance Cybersecurity,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review on Quantum Machine Learning Applications in Classification,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Syllabus Design and Planning with Artificial Intelligence and the Potential of Generative AI,REJECT,Does not provide evidence relevant to the research question.
+Hiring by Algorithms: The Role of AI in Recruitment and Selection with special reference to IT & Banking Sectors,REJECT,Does not provide evidence relevant to the research question.
+"AI-Driven Innovation and Digital Twins: Integrating MHE Automation to Enhance Smart Warehousing, Logistics, and FSMA Compliance in the Food Industry",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"Enhancing Suspicious Activity Reporting with Generative AI: Accuracy, Efficiency, and Compliance",PARSE_ERROR,"{""REJECT"",""The paper does not provide evidence relevant to the research question.""}"
+Harnessing Large Language Models Applications in Smart Manufacturing,REJECT,Does not provide evidence relevant to the research question on large language models helping automate systematic literature reviews.
+Robotic Advancements in Business Process Automation using Artificial Intelligence: An Investigative Study,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review of ChatGPT’s Role in Advancing Research Methodologies Across Education, Healthcare, and Economics",REJECT,Does not provide evidence specifically for literature review automation.
+Intelligent ERP AI Agent with RAG and LLM Integration: A Systematic Literature Review,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Implementation of Artificial Intelligence and Machine Learning in Manufacturing,REJECT,Does not provide evidence relevant to the research question.
+Immersive Analytics Meets Artificial Intelligence: A Systematic Review,REJECT,No reason provided.
+"Use, Performance, and Limitations of Large Language Models in Mental Health: A Systematic Review",REJECT,Does not provide evidence specifically for literature review automation.
+The Influence of Artificial Intelligence on User Experience Design: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Research on Intelligent Paradigm of English Grammar Teaching Driven by Large Language Models,REJECT,Does not provide evidence relevant to the research question.
+"Machine Learning and Deep Learning Approaches for Fake News Detection: A Systematic Review of Techniques, Challenges, and Advancements",REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+LLM-Based Code Generation: A Systematic Literature Review With Technical and Demographic Insights,REJECT,Does not provide evidence relevant to the research question.
+Continuous Business Process Improvement Driven by Large Language Models,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Computer Vision-Based Detection and Classification of Road Obstacles: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Literature Review: An Investigation Towards Finding Constructs For Performance Prediction of Students in an Online Engineering Course,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+The Analysis of AI Based Algorithms in Personalized and Adaptive E-learning Experiences,REJECT,Does not provide evidence relevant to the research question.
+Zero-BertXGB: An Empirical Technique for Abstract Classification in Systematic Reviews,KEEP,Directly evaluates LLMs for systematic review automation and abstract screening.
+Recognition of Handwritten Punjabi Characters Using Machine Learning Techniques,REJECT,Does not provide evidence relevant to the research question.
+A Recent Systematic Review of Ransomware Attack detection in machine learning techniques,REJECT,Does not provide evidence relevant to the research question.
+Leveraging LLMs for Systematic Reviews: Evaluating Venture Capital Investment Strategies Across Large Datasets,KEEP,Directly evaluates LLMs for systematic review automation.
+"Brief State of the Art on Human-AI in Software Engineering: Impact, Ethical Challenges, and Academic Evolution",MAYBE,Studies large language models but NOT specifically for literature review automation.
+A Systematic Literature Review of Machine Learning Methods to Forecast Chlorophyll-a in Lakes,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence for Circular Economy Transformation: System Design Insights from Emerging Applications,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of AI-Enabled Frameworks in Requirements Elicitation,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Personalized Music Education: A Systematic Review of AI Generation Methods,REJECT,Does not provide evidence relevant to the research question.
+AI-Driven Business Intelligence for Fraud Detection a Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Exploring the Landscape: A Systematic Review of Artificial Intelligence Techniques in Cybersecurity,REJECT,Does not provide evidence relevant to the research question.
+Construction of a knowledge graph of acupuncture famous doctors' medical cases based on information extraction from large language model,REJECT,Does not provide evidence relevant to the research question.
+Malware Detection and Analysis Using LLMs: A Review of Emerging Trends and Techniques,KEEP,"Directly evaluates LLMs for malware detection and analysis, which includes aspects of systematic review automation."
+Machine Learning Methods for Diagnosis of Human Diseases: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Preliminary Analysis of the Current Limitation and Future Directions of AI Applied to the Legal Domain Based on a SLR,MAYBE,Studies large language models in the legal domain but does not specifically focus on literature review automation.
+A Systematic Review of Deep Learning Microalgae Classification and Detection,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+Artificial Intelligence for Quality of Life Study: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+A New Systematic Literature Review Approach using Rayyan and Copilot on Apps used by persons with special needs,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Developing Innovative AI-Based Educational Guidance Systems to Meet the Needs of Each Student Individually: A Comprehensive Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+Essential Factors for Adopting AI in Smart Manufacturing,REJECT,Does not provide evidence relevant to the research question.
+Challenges and Opportunities of Generative AI in Accounting Education: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+ScholarGenie: A Multi-Agentic System for Automated Literature Summarization and Presentation Generation,KEEP,Directly evaluates LLMs for literature review automation and summary generation.
+Learning Tools Using Block-based Programming for AI Education,REJECT,Does not provide evidence relevant to the research question.
+Optimizing Article Screening and Information Extraction: A Hybrid Approach with GeminiAI and Vector Database,KEEP,Directly evaluates LLMs for literature reviews and systematic review automation.
+"A Systematic Literature Review of Advanced Machine Learning Techniques in Wireless Body Area Networks: Application, Challenges, and Future Directions",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Comprehensive Literature Review on Cotton Leaf Disease Classification Using Artificial Intelligence Techniques,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence in Financial Cybersecurity: A Comprehensive Review,REJECT,Does not provide evidence relevant to the research question.
+Navigating AI Adoption – An “AI Verse” Framework for Enterprises,REJECT,Does not provide evidence relevant to the research question.
+Women's Hairstyles Classification: A Systematic Literature Review using Topic Modelling,REJECT,Does not provide evidence relevant to the research question.
+The Evolution of AI-Driven Temperature and Moisture Sensing Systems (2010-2025): A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+AI for Cervical Cancer Identification,REJECT,Does not provide evidence relevant to the research question.
+Explainable AI in Maze Classification and Segmentation: A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"Artificial Intelligence in Higher Education: Opportunities, Challenges, and Ethical Considerations",REJECT,Does not provide evidence relevant to the research question.
+"AI-Enabled Competency-Based Learning: An Integrated Framework for Assessment, Adaptation, and Organizational Decision Support",REJECT,Does not provide evidence relevant to the research question.
+Effectiveness of Generative Artificial Intelligence for Scientific Content Analysis,KEEP,Evaluates LLMs for the analysis of scientific content in a systematic review scenario.
+Revisiting the Control Systems of Autonomous Vehicles in the Agricultural Sector: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Artificial Intelligence on Medical Imaging: COVID-19 and Tuberculosis Classification,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+From Segmentation to Disease Prediction: A Systematic Review of AI Methods for Adipose Tissue Analysis in Medical Imaging,REJECT,Does not provide evidence relevant to the research question.
+Exploring the Impact of Generative AI on CRM,REJECT,Does not provide evidence relevant to the research question.
+"Convergence of Large Language Models, Internet of Things, and Process Mining: A Systematic Literature Review",KEEP,"Directly evaluates LLMs for systematic review by analyzing 19,000 publications across four major databases."
+Machine Learning Implementations in Childhood Stunting Research: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+The Meta-Analysis AI in Cervical Cancer Detection and Diagnosis,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"The Intersection of Artificial Intelligence and Cloud Computing: Trends, Challenges, and Opportunities in a Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence for Integrated Pain and Delirium Prediction in Cardiac Care: A Joint Modeling Trajectories,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Large Language Models Applications in Computer Programming Teaching Evaluation Process,REJECT,Does not provide evidence relevant to the research question on automating systematic literature reviews.
+"Machine Learning for Early Detection of Diabetes: A Systematic Review of Methods, Datasets, and Challenges",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of Machine Learning Approaches for Trash Classification,REJECT,Does not provide evidence relevant to the research question.
+Enhancing Text-Based Deepfake Detection: A Comprehensive Evaluation of LoRA Fine-Tuned Large Language Models,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Deep Learning Methods for Fundus Image-Based Diabetic Retinopathy Classification,REJECT,Does not provide evidence relevant to the research question.
+Chained Prompting for Better Systematic Review Search Strategies,KEEP,Directly evaluates LLMs for systematic review automation.
+"Utilization of Deep Learning and Machine Learning Algorithms in Detection, Segmentation, and Classification of Brain Metastasis: A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Supervised Machine Learning Techniques for Predictive Maintenance in Industry 4.0,REJECT,Does not provide evidence relevant to the research question.
+A Review on Remote Patient Monitoring Systems,REJECT,Does not provide evidence relevant to the research question.
+Impact of Breast Density on Early Breast Cancer Detection and Classification: A Comprehensive Survey with Emphasis on Mammography,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence in Software Testing: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Integration of AI with the Cybersecurity: A detailed Systematic review with the practical issues and challenges,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Text to SQL AI Agentic Workflow Implementations: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+Educational Data Mining for Personalized Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question on using large language models to automate systematic literature reviews.
+Architectural Styles and Quality Attributes in AI-Based Video Software: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+When Large Language Models Meet Vector Databases: A Survey,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Artificial Intelligence in Nutrition: A Comprehensive Review of Applications and Challenges,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+An AI-Assisted Systematic Literature Review of the Impact of Vehicle Automation on Energy Consumption,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Systematic Literature Review on Application of Learning-Based Approaches in Continuous Integration,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+"Smarter Marketing, Stronger Trust: AI Adoption in SMEs",REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+AI-Powered MRI Scan Analysis for Enhanced Patient Hospitality: Real-Time Report Generation for Faster Diagnosis - A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models aiding in systematic literature reviews.
+A Survey and Prospects of Source Code Processing Techniques Based on Large Language Models,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+AI-Augmented Genomic Biomarker Identification for Precision Oncology: A Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review of Few-Shot and Zero-Shot Learning for NLP in Low-Resource Languages: Insights and Challenges,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Hybrid Machine Learning Approaches for Software Fault Prediction: A Systematic Review of Current Practices and Future Prospects,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"Sarcasm Detection in the Era of AI: A Systematic Review of Techniques, Datasets, Performance, and Future Outlook",REJECT,Does not provide evidence relevant to the research question.
+MuaLLM: A Multimodal Large Language Model Agent for Circuit Design Assistance with Hybrid Contextual Retrieval-Augmented Generation,REJECT,Does not provide evidence relevant to the research question.
+From Manual to Machine: How AI is Redefining Web Scraping for Superior Efficiency: A Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Integrating Large Language Models for Automated Vulnerability Scanning and Reporting in Network Hosts,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Concept Drift Mitigation in Time-Series Applications,REJECT,Does not provide evidence relevant to the research question.
+Breast Cancer Diagnosis With Explainable Artificial Intelligence (XAI): Uncovering Strengths and Biases,REJECT,Does not provide evidence relevant to the research question.
+Machine learning based system for the automation of systematic literature reviews,REJECT,Does not provide direct evidence on the use of large language models for literature review automation.
+Explainable Artificial Intelligence (XAI) in Insurance,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review of Low Resource Text Classification,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Systematic Review of Recent ChatGPT updates on Reporting of Radiology Cases with Reference to Magnetic Resonance Imaging of the Lumbar Spine,REJECT,Does not provide evidence relevant to the research question.
+Exploring LLMs Applications in Law: A Literature Review on Current Legal NLP Approaches,REJECT,Does not provide evidence directly related to the use of large language models for literature review automation.
+Fake News Detection Using Deep Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Evaluating the Landscape of AI in Ecology: A Systematic Review of Machine Learning for Species Distribution Models,REJECT,Does not provide evidence relevant to the research question.
+Enhancing AI Classification Performance: A Framework for Textual Data Quality Assessment,REJECT,Does not provide evidence relevant to the research question.
+Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review,REJECT,Does not provide evidence specifically for literature review automation.
+"Quantum Machine Learning for Network Intrusion Detection Systems, a Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question.
+A Review of Applying Large Language Models in Healthcare,MAYBE,Studies large language models in healthcare but does not specifically focus on literature review automation.
+A Study on Artificial Intelligence Based Automatic Vehicle Navigation,REJECT,Does not provide evidence relevant to the research question.
+Virtual Reality and Artificial Intelligence in Aviation Safety Training: A Comparative Review,REJECT,Does not provide evidence relevant to the research question.
+Introducing Geo-Glocal Explainable Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review of Recent Models for Agri-Food Supply Chain Management With Emphasis on the Application of Artificial Intelligence and Sustainability,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+ReAct-ExtrAct: A Tool for Source-Grounded Automated Data Extraction in Systematic Reviews,KEEP,Directly evaluates LLMs (Small Language Models) for systematic review automation.
+"A Machine Learning and Bibliometric Analysis of AI and Technology Adoption in Education: Behavioural Influences, Learning Systems and Applications",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Tabular Data Augmentation Using Artificial Intelligence: A Systematic Review and Taxonomic Framework,REJECT,Does not provide evidence relevant to the research question.
+"Artificial Intelligence Techniques for VLSI Design Automation: a Comprehensive Review of Placement, Routing, and Timing Optimization",REJECT,Does not provide evidence relevant to the research question.
+Intelligent Symptom Conversations: New Frontiers in AI-Powered Preliminary Healthcare Diagnosis,MAYBE,Studies large language models but NOT specifically for literature review automation.
+A Systematic Literature Review of Quantitative Models for Predicting Employee Attrition,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Natural Language Processing and Machine Learning for Analysis of Radiology Reports: A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review of CNN Approaches to Assist Diagnosis of Asbestos-Related Disease Using Medical Images,REJECT,Does not provide evidence relevant to the research question.
+A Review on Explainable Artificial Intelligence in Colorectal Cancer Biomarker Analysis using Microbiome Data,REJECT,Does not provide evidence relevant to the research question.
+Unsupervised COVID-19 Infection Segmentation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Need for XAI,REJECT,Does not provide evidence relevant to the research question.
+Large Language Models on Graphs: A Comprehensive Survey,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Operationalizing Machine Learning Models - A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Machine Learning for Skin Disease Diagnosis: A Systematic Review of Methods, Datasets, Metrics, and Challenges",REJECT,Does not provide evidence relevant to the research question.
+A Review on Machine Learning Styles in Computer Vision—Techniques and Future Directions,REJECT,Does not provide evidence relevant to the research question.
+Generative AI for Analog Integrated Circuit Design: Methodologies and Applications,REJECT,Does not provide evidence relevant to the research question.
+AI as Synthetic Users in Human-Centred Design: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Key Barriers to Effective English Report Writing Among Undergraduates in the Age of AI Assistance — A DEMATEL-Based Analysis,REJECT,Does not provide evidence relevant to the research question.
+Lane Detection in Autonomous Vehicles: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Short Review of Machine Learning and Artificial Intelligence Integration in Current Project Management Techniques,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Named Entity Recognition in User-Generated Text: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Beyond Automation: A Systematic Review of AI in Employee Recruitment,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review of Image Generation Models: Methods, Comparative Insights, and Available Datasets",REJECT,Does not provide evidence relevant to the research question.
+L-PRISMA: An Extension of PRISMA in the Era of Generative Artificial Intelligence (GenAI),KEEP,Directly evaluates LLMs for systematic review automation and evidence synthesis.
+Systematic Literature Review of Machine Learning Models and Applications for Text Recognition,REJECT,Does not provide evidence relevant to the research question.
+Brain Tumor Classification Based on Deep Learning Algorithms: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+AI-Driven Pattern Recognition in Digital Education: A Comprehensive Analysis of Machine Learning Approaches for Educational Data Mining,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Machine and Deep Learning Applications in IoT: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Critical Review of Feature Extraction and Machine Learning for Plant Disease Detection,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review on Digital Transformation Readiness in Secondary Schools in Underdeveloped Regions Using Secondary Data Classification,REJECT,Does not provide evidence relevant to the research question.
+"To study and analyze obfuscated, polymorphic, and zero-day malware behaviors: A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Overview of Backdoor Attacks in Large Language Models Within Communication Networks,REJECT,Does not provide evidence relevant to the research question.
+AI in Endoscopic Gastrointestinal Diagnosis: A Systematic Review of Deep Learning and Machine Learning Techniques,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning Applications in the Diagnosis of PCOS: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Towards Responsible and Ethical AI Chatbot in Education: A Guideline for Developers,REJECT,Does not provide evidence relevant to the research question.
+AI Approaches for Detecting and Mitigating DDoS Attacks in 5G Networks: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Toward Unified Multimodal Frameworks: A Systematic Review of AI-Driven and Immersive Technologies for Inclusive STEM Education,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Role of Artificial Intelligence in Boosting Cybersecurity and Trusted Embedded Systems Performance: A Systematic Review on Current and Future Trends,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Systematic Literature Review: Virus Prediction Based on DNA Sequences using Machine Learning and Deep Learning method,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Machine Learning-Based Personality Trait Detection Using Electroencephalographic Data,REJECT,Does not provide evidence relevant to the research question.
+Bioinspired Algorithms in Software Testing: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Exploring The Role of Interpretability in Adversarial Defense Mechanisms based Malware Classification,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Artificial Intelligence in Organizations: A Systematic Review of Operationalizing Generative Artificial Intelligence Capabilities for Organizational Performance,REJECT,Does not provide evidence relevant to the research question.
+Social Media Analysis in Building Customer Trust - Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Predicting Student Academic Path Using Machine Learning: Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Risks and Ethical Concerns in Cyber Security with Advancements of Artificial Intelligence - A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Literature Review on Machine Learning Research in Education,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+AI Ethics In Neurology: A Systematic Review on Ethical Concerns in Healthcare,REJECT,Does not provide evidence relevant to the research question.
+Review of Hospital Outpatient No-Show Explainable Prediction Using Machine Learning,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+The Latest Algorithm For Predicting Research Trends And Clusters In Higher Education: A Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Analysing the Acceptance and Impact of Artificial Intelligence in Higher Education: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+The Transformative Role of Artificial Intelligence in Pharmaceutical Innovation and Biomedical Studies,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Effectiveness of Machine Learning Algorithms in Threat Detection and Mitigation in Cyberspace: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Generative Adversarial Networks (GANs) Video Framework: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+The Impact of Artificial Intelligence on Art - A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+AI-Analyst: An AI-Assisted SDLC Analysis Framework for Business Cost Optimization,REJECT,Does not provide evidence relevant to the research question.
+Motor Imagery Signal Classification Using Adversarial Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Integrating artificial intelligence into the supply chain-Implications for management control: A systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Preparing Supply Chain Management Graduates for the Era of Artificial Intelligence and Industry 4.0,REJECT,Does not provide evidence relevant to the research question.
+Artificial intelligence for the selection and classification of fingerlings,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review on Aspect-Based Sentiment Analysis: Insights from Community Reports,REJECT,Does not provide evidence relevant to the research question.
+Diabetes Mellitus Prediction: Systematic Review of Prediction Models,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Systematic Review on Methodological Practices and Applications of LOG-RATIO Transformations in Compositional Data Analysis,REJECT,Does not provide evidence relevant to the research question.
+Using Role-Specialized LLM Agents for Workflow Execution in a Product Development Setting,REJECT,Does not provide evidence relevant to the research question.
+The Role of Quantum Computing in Transforming Healthcare: A Systematic Literature Review of Quantum Machine Learning Applications in Oncology,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+A Systematic Review and Meta-Analysis of Pneumonia Diagnosis Using Machine Learning Techniques,REJECT,Does not provide evidence relevant to the research question.
+Road Damage Detection using 3D LiDAR Technology: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Legal Judgment Prediction: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Detection of DoS and DDoS Attacks Using LSTM in Computer Networks: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Developing an AI Readiness Model for Software Project Management: A Thematic Analysis,REJECT,Does not provide evidence relevant to the research question.
+Factors Influencing Employability of Engineering Students and Predictive Modelling with Machine Learning Algorithms,REJECT,Does not provide evidence related to large language models helping automate systematic literature reviews.
+Eco-Efficiency in Logistics and Cross-Docking: A Systematic Literature Review on the Usability of Green Vehicles,REJECT,Does not provide evidence relevant to the research question.
+"Customer Experience in E-Commerce: A Systematic Review of Metrics, Models, and the Role of AI",REJECT,Does not provide evidence relevant to the research question regarding the use of large language models for automating systematic literature reviews.
+A Systematic Literature Review of Machine Learning to Predict Location in Social Media,REJECT,Does not provide evidence relevant to the research question.
+AI-Based Diabetic Retinopathy Detection and Classification: A Comprehensive Review,REJECT,Does not provide evidence relevant to the research question.
+"Multimodal AI for Active Listening: A Systematic Review of Empathy-Driven Human – AI Interaction via Speech, Facial Expression, Body Language, and Context",REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Approach to Predicting Reliability in Healthcare Using Knowledge Engineering,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence Innovation in Metropolitan Online Transportation Through Systematic Literature and Sentiment Review,REJECT,Does not provide evidence relevant to the research question.
+An Insight on the Timely Diagnosis of Diabetic Retinopathy Using Traditional and AI-Driven Approaches,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+A Review on Phishing Threats and Data Securityin Online Trading Systems using Artificial Intelligence Techniques,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Human-AI Text Classifier Using Feature Vectorization and ML Models,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Phishing Attacks: A Study of Machine Learning Methods and Their Effectiveness in E-Commerce,REJECT,Does not provide evidence relevant to the research question.
+Automated Breast Cancer Detection Systems: A Systematic Review of Machine Learning and Deep Learning Techniques (2015–2025),REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Unveiling AI-Enhanced Strategies for Early Detection and Support in Neurodevelopmental Disorders Diagnosis: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Detecting Throat Cancer From Speech Signals Using Machine Learning: A Scoping Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Malware Detection Based on Machine Learning Methods, Analysis, and Tools",REJECT,No reason provided.
+A Systematic Literature Review For Stock Price Prediction with Machine Learning,REJECT,Does not provide evidence relevant to the research question.
+Automatic Classification of Cardiac Arrhythmias Using Deep Learning Techniques: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Real-Time Text Classification of User-Generated Content on Social Media: Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of Current Approaches and Innovative Solutions for Combating Zero-Day Vulnerabilities and Zero-Day Attacks,REJECT,Does not provide evidence relevant to the research question.
+Examining the Threat Landscape of Generative AI: Attack Vectors and Mitigation Strategies for LLMs,REJECT,Does not provide evidence relevant to the research question.
+STPAI: On the Dangers of Performing STPA Using AI,KEEP,"Evaluates LLMs for performing STPA, which is related to safety analysis and potentially systematic literature review automation in a specific context."
+Imbalanced Classification Methods for Student Grade Prediction: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Systematic Review of AI-Driven Approaches to Self-Directed Learning,REJECT,Does not provide evidence relevant to the research question.
+Arabic Language Automatic Speech Recognition with Diacritics: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning to Enhance Security in Cloud Computing: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+TinyML: A Systematic Review and Synthesis of Existing Research,REJECT,Does not provide evidence relevant to the research question.
+The Extent of AI Applications in EFL Learning and Teaching,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"A Multimodal Systematic Review of Drivers’ Fatigue Detection Methodologies, Datasets, and Models",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Feature Engineering for Phishing Website Detection Using Machine Learning: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning-Based Spectrum Sensing in Cognitive Radio Networks: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Talking to Data: A Systematic Review of the Rise of Conversational Agents for Visual Analytics,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review on Recent Advancements in Deep and Machine Learning Based Detection and Classification of Acute Lymphoblastic Leukemia,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Machine Learning Approaches for In-Browser Cryptojacking Detection,REJECT,Does not provide evidence relevant to the research question.
+From Diagnosis to Treatment: A Systematic Review of Machine Learning Technologies in Depression Care Management,REJECT,Does not provide evidence relevant to the research question regarding large language models for literature review automation.
+Artificial intelligence based early warnings and intervention models for student’s success in institutions of higher learning: A review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Identifying The Challenges to Help the Diffusion of Artificial Intelligence By Using a Hierarchical Decision Model,REJECT,Does not provide evidence relevant to the research question.
+Explainable AI for Medical Image Analysis: Enhancing Diagnostic Transparency and Clinical Trust,REJECT,Does not provide evidence relevant to the research question.
+Trends and Challenges for AI in Higher Education,REJECT,Does not provide evidence relevant to the research question.
+AI-Assisted Research Workshop: A Strategy to Enhance Engagement and Motivation in Engineering Education,REJECT,Does not provide evidence relevant to the research question.
+"Analysis of RAISA (Robotics, Artificial Intelligence & Service Automation) and Dubai Tourism",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Review of Face Emotion Recognition Using Feature Extraction Techniques,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review on Crop Leaf Disease Identification Using Machine Learning and Deep Learning Techniques,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Identifying Twelve Emerging Models of Social Technologies Implementation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning Pipelines for Image-based Classification of Rice Grain Varieties: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Artificial Intelligence-Driven Conceptual Framework to Generate Value from the Data in the Banking Industry: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Advancing Automated Screening: A Comprehensive Synthesis of Deep Learning Innovations and Clinical Translation in Diabetic Retinopathy Detection (2017-2025),REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+AI Agent for Scientific Paper Analysis,KEEP,Directly applies large language models for systematic review automation.
+Role of Artificial Intelligence in Online Education: A Systematic Mapping Study,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Machine Learning Algorithms for Human Status Detection,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review on Breast Cancer Prediction and Classification by using Machine Learning and Deep Learning Methods,REJECT,Does not provide evidence relevant to the research question.
+Intelligent and Innovative Approaches to Delivering Social Welfare Schemes in India: Leveraging Artificial Intelligence for Public Impact,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Advancing Aviation Safety Through Machine Learning and Psychophysiological Data: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+AI-Enabled Blockchain as a Tool for Enhancing Corporate Governance and Mitigating Fraud: A Conceptual Framework,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning for Cyber Threat Detection in Cloud Computing: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Prompts Engineering Challenges in Software Code Generation,REJECT,Does not provide evidence relevant to the research question.
+Multi-Modal Financial Data Visualization: A Systematic Review of Integrated Personal Finance Management Interfaces,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Software Vulnerability Prediction Models,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Image-Based Malware Classification: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Visualization in Code Clone Detection Models,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Approaches for Phishing Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Review of Basketball Shooting Analysis Based on Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Machine Learning-Based Intrusion Detection Systems for the Internet of Drones: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Machine Learning for Text Anomaly Detection: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Encoding Conceptual Models for Machine Learning: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review on Realtime Emotion Detection Using AI Approach,REJECT,Does not provide evidence relevant to the research question.
+Monitoring Leakage Current in Insulator Strings for Flashover Risk Prediction: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Review of Machine Learning Applications in Sustainability and Financial Prediction,REJECT,Does not provide evidence relevant to the research question.
+Hidden Markov Models: A Cutting-Edge Review of Their Role in Text Classification,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"AI-Driven Solutions for Power Systems: A Systematic Review on Efficiency Optimization, Fault Detection, and Renewable Energy Integration",REJECT,Does not provide evidence relevant to the research question.
+Identifying the Factors Affecting Student Academic Performance and Engagement Prediction in MOOC Using Deep Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Phishing Classification Techniques: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Using Machine Learning-based Algorithms to Predict Academic Performance - A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Adaptive Robotic Behavior in Industrial Human–Robot Collaboration: A Systematic Review of Taxonomies, Enabling Mechanisms, and Research Frontiers",REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Health Risk Prediction and Prevention Platform: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Automated detection of myocardial infarction using ECG-based artificial intelligence models: a systematic review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+AI as a Tool to Enhance Vocational Learning through Integration with LMS,REJECT,Does not provide evidence relevant to the research question.
+Advancing Artificial Intelligence with a Systematic Review of Neuro-Symbolic Systems,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"Systematic Literature Review of Information Extraction From Textual Data: Recent Methods, Applications, Trends, and Challenges",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Investigating the Taxonomy of Character Recognition Systems: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Comparing Machine Learning for SQL Injection Detection in Web Systems,REJECT,Does not provide evidence relevant to the research question.
+Identifying the Challenges of Using Artificial Intelligence in Providing Healthcare Services: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+The Utilization of Machine Learning for Cheating Detection in FPS Games,REJECT,No reason provided.
+Systematic Literature Review of Machine Learning Methods for Emotion Recognition Using EEG and Physiological Signals in Healthcare,REJECT,Does not provide evidence relevant to the research question.
+Automated Classification of EQ-5D Literature in PubMed Using Multi-Phase Learning and LLM-Assisted Co-Training,KEEP,Directly evaluates LLMs for systematic review automation and evidence synthesis.
+Predictive Modeling of Child Identity Risk using Machine and Deep Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Machine Learning Techniques Deployed in Agriculture: A Case Study of Banana Crop,REJECT,Does not provide evidence relevant to the research question.
+Business Process Automation in SMEs: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Artificial Intelligence in Dyslexia Research and Education: A Scoping Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of the Current State of Transfer Learning Accelerated CNN-Based Plant Leaf Disease Classification,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Transparent Diabetes Risk Prediction through Interpretable Machine Learning and XAI Integration,REJECT,Does not provide evidence relevant to the research question.
+Intelligent Monitoring and Diagnosing Capability in Healthcare: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+Mapping the Landscape of DDoS Attack Detection with Machine Learning in SDN,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence and Wearable Technologies for Upper Limb Neurorehabilitation,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning in Education: A Systematic Review of Predictive Models for Student Performance,REJECT,Does not provide evidence relevant to the research question.
+Digital Twins in Manufacturing: A Systematic Literature Review With Retrieval-Augmented Generation,REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review for Sentiment Analysis Using Big Data social media Streams,REJECT,Does not provide evidence relevant to the research question.
+Maintainability Challenges in ML: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Approaches for Phishing Detection Using URL Analysis,REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Study on the Real-Time Text Categorization of User Generated Content using Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Metaheuristic-Based Feature Selection Techniques for High-Dimensional Waste Classification in Smart City Applications,REJECT,Does not provide evidence relevant to the research question.
+WIP: Engineering Education at Regional Campuses: A Systematic Review of Literature,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence Approaches for Toxic Comment Classification: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Exploring AI Applications for Optimal Business Location Selection in Smart Cities: A Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Intelligent Fraud Detection in Financial Statements Using Machine Learning and Data Mining: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Advances in Non-Contact Cardiovascular Monitoring: A Systematic Review of Face-Based Heart Rate and Oxygen Saturation Estimation With Machine Learning,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Evaluating the Effectiveness of Artificial Intelligence in Predicting Adverse Drug Reactions among Cancer Patients: A Systematic Review and Meta-Analysis,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Literature Review on the Application of Machine Learning in the Dry port-seaport System,REJECT,Does not provide evidence relevant to the research question.
+Strengthening Supply Chain Resilience Through AI and Big Data - A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Review of Artificial Intelligence Integration Opportunities and Priorities in Healthcare Flow,REJECT,Does not provide evidence relevant to the research question.
+Development of Fuzzy Logic-Based Adaptive Cruise Control for Electric Go-Karts,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+AI-Based Sentiment and Emotion Analysis of Health Tweets for Healthcare Application: A Review,REJECT,Does not provide evidence relevant to the research question.
+Ensembles of Large Language Models for Identifying EQ-5D Studies in Pubmed Based on their Abstracts,KEEP,Directly evaluates LLMs for systematic review automation.
+The Outcomes and Publication Standards of Research Descriptions in Document Classification: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence for Atrial Fibrillation Detection: A Systematic Review of Recent Advances in ECG-Based Deep Learning Models,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+State of Agile software development in the moroccan context and Integration of AI: A systematic review (SLR),REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+A Systematic Review on BC Technique for High Level Communication Network Where the Sensors Are used in GCN,REJECT,Does not provide evidence relevant to the research question.
+A Survey on Machine Learning and Deep Learning Techniques for Alzheimer’s Disease Prediction,REJECT,Does not provide evidence relevant to the research question.
+Analyzing the Impact of Artificial Intelligence in the Financial Industry,REJECT,Does not provide evidence relevant to the research question.
+Multimodal Intelligence in Oncology: A Systematic Review of Deep Learning and Attention-Based Fusion Strategies for Breast Cancer,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Soft Skills and Ethics: A Different Perspective on Engineering Competencies and the Future of AI Development,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review of Computational Intelligence Approaches for Improving Energy Optimization of Cluster and Routing Protocols in Wsns,REJECT,Does not provide evidence relevant to the research question.
+Learning Under Concept Drift for Regression—A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Fibromyalgia Detection and Diagnosis: A Systematic Review of Data-Driven Approaches and Clinical Implications,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Role of Artificial Intelligence in Shaping the Future of HR Marketing: Opportunities and Challenges,REJECT,Does not provide evidence relevant to the research question.
+Optimizing Generative AI Applications: A Comparative Study of Effective Prompting Techniques,REJECT,Does not provide evidence relevant to the research question.
+From Policy to Practice: A Systematic Literature Review of AI-Driven Knowledge Base Construction for Cybersecurity Compliance,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+A Systematic Review of Natural Language Processing Techniques for Legal Document Recognition,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Role of AI-Driven Support Systems in Reducing Nurse Turnover: A Systematic Review of Effectiveness and Perceptions,REJECT,Does not provide evidence relevant to the research question.
+Exploring the Landscape of Tourism Knowledge Graphs: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Comparative Study of the Working of Various AI Classifiers for Identifying Ragas of Indian Classical Music,REJECT,Does not provide evidence relevant to the research question.
+The Current State of Software Engineering Employing Methods Derived from Artificial Intelligence and Outstanding Challenges,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Cardiac Arrhythmia Classification using Ensemble Machine Learning Algorithms with PPG and ECG signals,REJECT,Does not provide evidence relevant to the research question.
+Software Engineering Approaches for TinyML based IoT Embedded Vision: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Application of AI Tools in Project Stakeholder Management,REJECT,Does not provide evidence relevant to the research question.
+Automated Classification: Enhancing Literature Analysis Efficiency in Research Articles Through Machine Learning,REJECT,Does not specifically mention large language models or their application in literature review automation.
+"Systematic Literature Review on IoT-based Botnet Attacks: Techniques, Trends, and Challenges",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of Machine Learning Techniques for GNSS Use Cases,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Metastatic Breast Cancer Detection Using Deep Learning Algorithms: A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+A Systematic Review of EEG Signals Classification Using Machine Learning and Deep Learning Approach,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Systematic Literature Review: Machine Learning for Software Fault Prediction,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+Enhancing Blockchain Transaction Tracking: A Systematic Review of DLT-Based Financial Systems,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Persuasive Design Principles in Mixed Reality for Generating Memorable User Experience,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Vision-Based Deep Learning Models for Diagnosing Tropical Crop Diseases and AI Innovations,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of the Impact of Pedagogical Agents on Learners' Learning Outcomes,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Exploring AI-Driven Supply Chain Innovations from Industry 4.0 to 6.0: A Comprehensive Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning-Based Road Safety Prediction Strategies for Internet of Vehicles (IoV) Enabled Vehicles: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Check It Before You Wreck It: A Guide to STAR-ML for Screening Machine Learning Reporting in Research,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Leveraging Machine Learning for Breast Cancer Prognosis: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+A Review on Sri Lankan Sign Language Interfaces for Large Language Model Interaction,REJECT,Does not provide evidence relevant to the research question.
+Al-Quran Recitation or Sound Processing Analysis : A Systematic Literature Review on Methods,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Quantum Machine Learning Revolution in Healthcare: A Systematic Review of Emerging Perspectives and Applications,REJECT,Does not provide evidence relevant to the research question.
+Opening the Black Box: A systematic review on explainable artificial intelligence in remote sensing,REJECT,Does not provide evidence relevant to the research question.
+Findings on Machine Learning for Identification of Archaeological Ceramics: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+A Systematic Study About Chronic Disease Prediction Strategies using Artificial Intelligence based Algorithms,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Existing statistical measures and techniques using Artificial Intelligence and Machine Learning in diagnosis and prognosis of lung cancer using multi-modal medical images: A systematic review,REJECT,Does not provide evidence relevant to the research question.
+A Machine Learning-Based Approach to Cognitive Behavioural Therapy for Adolescents' Academics: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Chatbot Strategies in Web Development: A focus on Digital Marketing,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence (AI) Assisted Literature Review,KEEP,Directly evaluates LLMs and AI technologies for literature review optimization and automation.
+AI Security for Geoscience and Remote Sensing: Challenges and future trends,REJECT,Does not provide evidence relevant to the research question.
+Exploring the Integration of Generative AI Tools in Software Testing Education: A Case Study on ChatGPT and Copilot for Preparatory Testing Artifacts in Postgraduate Learning,REJECT,Does not provide evidence relevant to the research question.
+Explainable AI (XAI) Techniques in Sentiment Analysis – A Systematic Review,REJECT,No reason provided.
+Partial Occlusion in Facial Expression Recognition: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Limitations of RPA Implementations: Exploring the Barriers of Organizational Environments,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of Cloud Enabled AI Framework for Optimizing the Software Development Life Cycle,REJECT,Does not provide evidence specifically for literature review automation.
+"Twitter Hate Speech Detection: A Systematic Review of Methods, Taxonomy Analysis, Challenges, and Opportunities",REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Navigating AI to Unpack Youth Privacy Concerns: An In-Depth Exploration and Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Automatic Multiple Choice Question Generation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Comprehensive Survey of Event Extraction Methods in Natural Language Processing,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review: Classifying IoT Botnet Data Features Based on Its Lifecycle,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+"Systematic Review of Machine Learning Applications in Geophysics: Integrating Seismic, Potential Field, Geological Modelling, and Natural Hazard Domains",REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Deep Learning-Based Brain Tumor Classification Using Filter and Wrapper Feature Reduction Techniques,REJECT,Does not provide evidence relevant to the research question.
+Sustainable Software Engineering Practices for Supply Chain Optimization: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Predicting Academic Performance of University Students Using Machine Learning: A Case Study in the UK,REJECT,Does not provide evidence relevant to the research question.
+Hybrid Approaches to Optimization and Machine Learning Methods,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning for Brain Tumour Detection: A Systematic Review of Segmentation and Classification Methods,REJECT,Does not provide evidence relevant to the research question.
+Improvement of Learning Ability and Prediction Accuracy of Intelligent Software Through Machine Learning and Deep Learning Algorithms,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+"AI in Satellite Image Processing and Earth Observation-A Systematic Review of Methods, Applications, and Challenges",REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Literature on Automated Sleep Scoring,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Approaches for Fake Reviews Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Requirements Engineering and Maintenance for Embedded Software,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+AI Approaches in Education Based on Individual Learner Characteristics: A Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Literature Review of E-Wallet: The Technology and Its Regulations in Indonesia,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Bridging the Knowledge Gap: Encouraging AI-Based ERP Implementation in Malaysian SMEs for Enhanced Business Growth,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Techniques Based on Hyperspectral Imaging for Waste Classification: A Review,REJECT,Does not provide evidence relevant to the research question.
+"Leveraging Artificial Intelligence in Healthcare: Opportunities, Challenges, and Future Prospects",REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review on Phishing Attacks Detection Techniques based on Machine Learning,REJECT,Does not provide evidence relevant to the research question.
+Advancements and Challenges in Association Rule Mining for Big Data: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"Exploring the Intersection of Big Data and AI With CRM Through Descriptive, Network, and Contextual Methods",REJECT,No reason provided.
+Intrusion Detection Systems Based on Machine Learning Approaches: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Supply Chain Optimization: Machine Learning Applications in Inventory Management for E-commerce,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Natural Language Processing in Advertising – A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Swarm Intelligence (SI) Toward Target Search Problems,REJECT,Does not provide evidence relevant to the research question.
+Are Autonomous Agents the Inevitable Future of Decentralized Finance? A Review and Forward Outlook,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+AI-Assisted Theorem Discovery: Revolutionizing Mathematical Exploration,REJECT,Does not provide evidence relevant to the research question.
+Explainable AI for Eye Tracking-Based Prediction: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+AI Techniques and Applications for Online Social Networks and Media: Insights From BERTopic Modeling,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review: Are Automated Essay Scoring Systems Competent in Real-Life Education Scenarios?,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Academic Stress of Students in Higher Education using Machine Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of the Literature on Machine Learning Methods Applied to High Throughput Phenotyping in Agricultural Production,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Systematic Literature Review: Machine Learning in Education to Predict Student Performance,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Sign Language Classification With MediaPipe Hand Landmarks,REJECT,Does not provide evidence relevant to the research question.
+Ensemble Classifiers in Software Defect Prediction: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of Contemporary Breast Cancer Detection Techniques Using Machine Learning,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review on Social Bots Account Detection Using Machine Learning,REJECT,Does not provide evidence relevant to the research question.
+Performance Analysis of Spam Mail Detection Using Machine Learning,REJECT,Does not provide evidence relevant to the research question.
+From the Past to the Future: 10 Years of Discrete-Event Simulation and Machine Learning Through a Systematic Review of WSC Proceedings,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Speech to Text: A Natural Language Processing Utilization to Herbal Plant Identification,REJECT,Does not provide evidence relevant to the research question.
+WIP: Literature Review on LLMs to Improve Code,REJECT,Does not provide evidence relevant to the research question.
+External Validation of AI Models for Skin Diseases: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Emerging Results on Automated Support for Searching and Selecting Evidence for Systematic Literature Review Updates,REJECT,Does not provide evidence relevant to the use of large language models for literature review automation.
+A Systematic Review of Facial Micro-Expression Recognition,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence Techniques for the Ransomware Detection: Current Methods and Challenges,REJECT,Does not provide evidence relevant to the research question.
+Utilization of Machine Learning Approaches for Rainfall Data Imputation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Music Genre Classification Using Machine Learning (XGBoost): A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Implementation of Deep Learning for Breast Cancer Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Sustainable Industry 5.0 and Digital Transformation: Analytical Insights on Challenges, AI-Driven Strategies, Frameworks, and Future Directions",REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence for Emerging Technology in Surgery: Systematic Review and Validation,REJECT,Does not provide evidence relevant to the research question.
+Dimension Reduction Techniques for Machine Learning-Based AC Microgrid Fault Diagnosis: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+A Systematic Literature Review on Few-Shot Image Classification,REJECT,Does not provide evidence relevant to the research question.
+Advancements in Air Pollution Prediction and Classification Models: Exploring Emerging Frontiers,REJECT,Does not provide evidence relevant to the research question.
+Deep Learning for Music: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Opportunities, Applications, and Challenges of Edge-AI Enabled Video Analytics in Smart Cities: A Systematic Review",REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"Systematic Review of Fake News, Propaganda, and Disinformation: Examining Authors, Content, and Social Impact Through Machine Learning",REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Artificial Intelligence Driven Smart Farming for Accurate Detection of Potato Diseases: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Commit Classification Into Software Maintenance Activities: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Integration of Federated Learning and Blockchain for the Provision of Secure Big data Analytics: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Quantum Machine Learning for the Future Medical Analysis: A Comprehensive Review and Future Prospects,REJECT,Does not provide evidence relevant to the research question.
+A systematic assessment and meta-analysis of machine learning methods for predicting and Classifying severe Long Term kidney disease,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Personalized Treatment Planning using Machine Learning Models: A Review,REJECT,Does not provide evidence relevant to the research question.
+Extracting and Analyzing Factors to Identify the Malicious Conversational AI Bots on Twitter,REJECT,Does not provide evidence relevant to the research question.
+Lung cancer prediction model using ensemble learning techniques and a systematic review analysis,REJECT,Does not provide evidence relevant to the research question.
+Wrapper and Hybrid Feature Selection Methods Using Metaheuristic Algorithms for English Text Classification: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+The Detection of Dysarthria Severity Levels Using AI Models: A Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Literature Review of Cyber Security Monitoring in Maritime,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review: Role of AI Algorithms for Automated Diagnosis of Diabetic Cardiac Autonomic Neuropathy [DCAN],REJECT,Does not provide evidence relevant to the research question.
+Assessment of the Clinic's Digital Maturity Achievement in Terms of Patient-orientation via Call-Center Dialogues Emotional Analysis,REJECT,Does not provide evidence relevant to the research question.
+Medical Recommender Systems: a Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence and Blockchain in the Metaverse,REJECT,Does not provide evidence relevant to the research question.
+Exploring COVID-19 Vaccine Hesitancy Through Topic Modeling: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+AI-Driven Innovations in Stock Exchanges: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Mapping the Landscape of Digital Transformation Technologies in Insurance: A Bibliometric and Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Bio-Inspired Feature Selection Algorithms With Their Applications: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+Machine Learning and Marketing: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Five Strategies for Bias Estimation in Artificial Intelligence-based Hybrid Deep Learning for Acute Respiratory Distress Syndrome COVID-19 Lung Infected Patients using AP(ai)Bias 2.0: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Exploring Applications of Convolutional Neural Networks in Analyzing Multispectral Satellite Imagery: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review and Evaluation of Sustainable AI Algorithms and Techniques in Healthcare,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Machine Learning Approaches for EV Charging Management: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Legaltech in Legal Education: A Systematic Review of the Training of Technological Competencies,REJECT,Does not provide evidence relevant to the research question.
+Deep Learning Techniques For Dental Caries Detection And Prosthodontics: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+"Spoken in Jest, Detected in Earnest: A Systematic Review of Sarcasm Recognition—Multimodal Fusion, Challenges, and Future Prospects",REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+Trends Of Machine Learning Techniques for Enhancing Court Decision Making,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Early Detection of Mental Health Disorders Based on Social Media Activity Patterns Using Machine Learning Algorithms,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+Bridging Big Data Analytics and Risk Governance: A Systematic Review the Role of AHP in Financial Institution,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review and Taxonomy of Ransomware Detection Based on Artificial Intelligence Algorithms,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Integration of MLOps into the Software Development Lifecycle: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+AI Driven Fraud Detection Models in Financial Networks: A Comprehensive Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence and Customer Experience: A Systematic Review Across Industries 2021 - 2025,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Breast Cancer Classification Using Convolutional Neural Network: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Approaches, Applications, and Challenges of Using Sentiment Analysis for False Information Detection: A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question.
+Explainable AI for Sensor Signal Interpretation to Revolutionize Human Health Monitoring: A Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Advancements in Skin Cancer Diagnosis: A Literature Survey and Hybrid Approach Employing SVM and DNN Models with Results Analysis,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+"AI Driven Predictive Maintenance in Water and Wastewater Systems: Enhancing Efficiency, Reliability, and Sustainability",REJECT,Does not provide evidence relevant to the research question.
+"Using AI to Improve Emergency Care: A Detailed Study of Benefits, Challenges and What's Next",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Multimodal Dataset Development for Renewable Energy Hoax Detection,REJECT,Does not provide evidence relevant to the research question.
+Leveraging Artificial intelligence for Quality Compliance: A Comprehensive Review in the Smart Manufacturing Context,REJECT,Does not provide evidence relevant to the research question.
+E-Commerce Fraud Detection Based on Machine Learning Techniques: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Machine Learning and Deep Learning Methods for Semantic Segmentation,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Effects of Cyber Security Attacks on Data Integrity in AI,REJECT,Does not provide evidence relevant to the research question.
+Horticulture image based weed detection in feature extraction with dimensionality reduction using deep learning architecture,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Machine Learning based Approaches on Pathology Detection in Gastrointestinal Endoscopy,REJECT,Does not provide evidence relevant to the research question.
+Exploring the Advances in Using Machine Learning to Identify Technical Debt and Self-Admitted Technical Debt,REJECT,Does not provide evidence relevant to the research question.
+Intelligent Research Summarization: Enhancing Academic Productivity through AI for a More Sustainable Future,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Optimizing Lung Cancer Detection Methodologies: A Comprehensive Systematic Review and the Development of PRECISE-Net,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Artificial Intelligence and Ethical Governance: A Systematic Review of Current Trends and Future Directions,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Towards Intelligent Anemia Detection: An Empirical Analysis of Clinical and Imaging-Based Machine Learning Approaches,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Enhancing Education through Ethical Integration of Generative AI,REJECT,Does not provide evidence relevant to the research question.
+An AI-Driven Framework for Agricultural Data Interoperability Informed by Literature and Stakeholder Insights,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Artificial Intelligence in Analyzing Medical Imaging in Detecting Cancers,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Artificial Intelligence and Internet of Things (AI-IoT) Technologies in Response to COVID-19 Pandemic: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+State of the Art and Future Directions of Healthcare 4.0: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Deep Learning Techniques for Lung Cancer Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Transformer-Based Models for Arabic Text Sentiment Analysis: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Analytical Comparison of Medicinal Plant Species Identification Using Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of Quantitative MRI Brain Analysis Studies in Multiple Sclerosis Disease,REJECT,Does not provide evidence relevant to the research question.
+Exploring Datasets and Techniques in Misinformation Detection: A Systematic Literature Review on Advancements and Challenges,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning Algorithm and Practice in Artificial Intelligence Marketing,REJECT,Does not provide evidence relevant to the research question.
+Advancement in Early-Stage Detection and Treatment of Endometrial Cancer: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review of Machine Learning and Deep Learning Techniques for Brain Tumor Classification, and Grading",REJECT,Does not provide evidence relevant to the research question regarding large language models aiding in automated systematic literature reviews.
+A Systematic Review of Deep Learning Techniques in Colon Cancer Screening,REJECT,Does not provide evidence relevant to the research question.
+AI-Assisted Systematic Review on the Impact of Protein Supplementation for Muscle Building on Kidney Function in Healthy Adults,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Analysing the Role of Multi-Agent AI Models for Autonomous Business Decision Systems,REJECT,Does not provide evidence specific to large language models for literature review automation.
+Emerging Trends in Realistic Robotic Simulations: A Comprehensive Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+LegalMind: Agentic AI-Driven Process Optimization and Cost Reduction in Legal Services Using DeepSeek,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of Machine Learning for Ovarian Cyst Detection using Ultrasound Images,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Machine Learning Techniques for Enhancing Software Requirement Specification: Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review: Detecting Plant Diseases Using Machine Learning Techniques,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review for IoT-Based Cage Cleaning Automation,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Literature Review on Evolvable Knowledge Graphs in Manufacturing,REJECT,Does not provide evidence relevant to the research question.
+Evaluation Metrics and Ethical Concerns in the Design of Adaptive AI Chatbots,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Literature Review on Plant Disease Detection: Motivations, Classification Techniques, Datasets, Challenges, and Future Trends",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Machine Learning Algorithms for Epilepsy Detection Based on Published EEG Databases: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning based Detection of Post Traumatic Stress Disorder of Mental Health,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Natural Language Processing (NLP),REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Blockchain Technology to Maintain Data Integrity: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Using Machine Learning Techniques to Address IoT Forensics Challenges,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+Development of a Multi-Disease Diagnostic System Utilizing Convolutional Neural Networks (CNNs): A Systematic Review of Deep Learning Applications in Image-Based Medical Diagnosis,REJECT,Does not provide evidence relevant to the research question.
+"Breast Cancer Detection with CNNs: A Systematic Review of Datasets, Challenges, and Accuracy",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Revolutionizing Forensic Odontology with Artificial Intelligence: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+Cross-Dataset Binary and Ordinal Diabetic Retinopathy Classification with Deep Learning and Statistical Evaluation,REJECT,Does not provide evidence relevant to the research question.
+Transforming Business Innovation Through AI and Data Science,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Gait Analysis in the Context of Multimodal Sensing Fusion and AI,REJECT,Does not provide evidence relevant to the research question.
+"Metaverse Unbound: A Survey on Synergistic Integration Between Semantic Communication, 6G, and Edge Learning",REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Survey of Infant Cry Classification Research Trends and Methods: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Identification of Anomalous Behavior Through the Observation of an Individual’s Emotional Variation: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Toward Approximate Computing for Deep Learning in Embedded Systems: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Comparative Study of Machine Learning Based Techniques for Plant Leaves Segmentation,REJECT,Does not provide evidence relevant to the research question.
+Research on Retrieval-Augmented Architecture Design and Implications for Generative AI-Powered Question-Answering Teaching Assistant Systems,REJECT,Does not provide direct evidence for large language models helping automate systematic literature reviews.
+A Comparison of Random Forest and Support Vector Machine Classification Algorithms for Imbalanced and Balanced Rodent Tuber Dataset with Random Oversampling Method,REJECT,Does not provide evidence relevant to the research question.
+Review of Machine Learning in Baseball Analytics for Performance Improvement and Future Directions,REJECT,Does not provide evidence relevant to the research question.
+Entity Matching in the Era of Language Models: A Structured Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+"LLMOps in Action: A Framework for Designing, Deploying, and Governing Advanced Chatbots",REJECT,Does not provide evidence relevant to the research question.
+Eye Tracking-Based Autism Detection: Machine Learning Approaches and Clinical Translation Potential,REJECT,Does not provide evidence relevant to the research question.
+A Survey of Post-Hoc XAI Methods From a Visualization Perspective: Challenges and Opportunities,REJECT,No reason provided.
+Machine Translation Performance for Low-Resource Languages: A Systematic Literature Review,REJECT,No reason provided.
+Securing Agentic AI Systems - A Multilayer Security Framework,REJECT,Does not provide evidence relevant to the research question.
+The Transformative Power of Artificial Intelligence in the Future of Human Resource Management,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"AI-Driven Drilling in Mining: Systematic Review of Smart Technologies, Challenges, and Pathways to Sustainable Automation",REJECT,Does not provide evidence relevant to the research question.
+"Next-Generation AI-Driven Ransomware Detection: Trends, Taxonomy, and Their Limitations",REJECT,Does not provide evidence relevant to the research question.
+Systematic Literature Review: Toxic Comment Classification,REJECT,Does not provide evidence relevant to the research question.
+Early Brain Tumor Detection using AI: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+A Comprehensive Literature Review on AI and Blockchain-Enabled Frameworks for Secure and Intelligent Healthcare Delivery in India,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Survey on Machine Learning Classifier Systems to Address Class Imbalance,REJECT,Does not provide evidence relevant to the research question.
+Large Language Model-based Multimodal Knowledge Distillation: A Review of Methodologies and Applications,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Literature Review on Early Diagnosis of Oral Squamous Cell Carcinoma by Deep Learning Techniques,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Literature Review of XAI-based Approaches on Brain Disease Detection using Brain MRI Images,REJECT,Does not provide evidence relevant to the research question.
+AI and Adaptive Cybersecurity Strategies in Higher Education Institutions (HEIs): Towards a Secure Digital Infrastructure,REJECT,Does not provide evidence relevant to the research question.
+AI Shield: Early Heart Failure Detection with SVM Insights,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Graph Neural Network for Node Clustering in Homogeneous Attributed Networks,REJECT,Does not provide evidence relevant to the research question.
+AI Based Risk Prediction in Human Machine Systems for Occupational Safety: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Convolutional Neural Network (CNN) Algorithm Development for Quality Measurement in Tire Product Classification: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Framework for Deep Learning-Based Language Models Using Multi-Task Learning in Natural Language Understanding: A Systematic Literature Review and Future Directions,REJECT,Does not provide direct evidence for large language models automating systematic literature reviews.
+Generative Adversarial Networks for Anomaly Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Diabetes Diagnosis Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning in Diabetes Modeling,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence in Magnetic Resonance Imaging (MRI): A Systematic Review of Deep Learning Techniques for Medical Diagnosis,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review on Explainable Artificial Intelligence in Railway: Taxonomy, Application, and Prospect",REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Advancements in Waste Segregation Through Machine Learning and Integrating AI for Sustainable Waste Management,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews.
+Explainable Artificial Intelligence for Early Cardiovascular Disease Diagnosis: a Global Systematic Review With Central Asian Gap Analysis,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Solar-Safe: An Edge AI - Powered Fault Detection in PhotoVoltaic Modules Using Deep Learning Models,REJECT,Does not provide evidence relevant to the research question.
+"AI in Education: Transforming Communication, Security, and Management in Smart EdTech Ecosystems",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of Stock Market Forecasting Utilizing Machine Learning and Deep Learning,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Role of Reinforcement Learning in Production Control: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Robotics Utilization in Automatic Vision-Based Assessment Systems From Artificial Intelligence Perspective: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Robotic Process Automation and Intelligent Automation Security Challenges: A Review,REJECT,Does not provide evidence relevant to the research question.
+Can LLMs be Trusted for Evaluating RAG Systems? A Survey of Methods and Datasets,MAYBE,Studies large language models but NOT specifically for literature review automation.
+"Advancements and Challenges in Video-Based Deception Detection: A Systematic Literature Review of Datasets, Modalities, and Methods",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Analysis of different machine learning approaches in the context of urban mobility: a systematic review,REJECT,Does not provide evidence relevant to the research question.
+On the Need to Rethink Trust in AI Assistants for Software Development: A Critical Review,REJECT,No reason provided.
+"Generative AI–Driven Conversational Commerce and Consumer Behavior: Investigating Trust, Social Influence, and Purchase Intent in India’s Direct Selling Sector",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Assistive Automation through Voice Intelligence: A Systematic Review of Smart Home Technologies for the Visually Impaired,REJECT,Does not provide evidence relevant to the research question.
+Agentic AI: Autonomous Intelligence for Complex Goals—A Comprehensive Survey,REJECT,Does not provide evidence relevant to the research question.
+Research Trends in the Use of Recommender Systems and Artificial Intelligence Techniques in E-Commerce,REJECT,Does not provide evidence relevant to the research question.
+Comparing Decision Tree Algorithms for Business Classification Problems – A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"Agriculture 4.0 and Automation: IoT Applications, Smart Storage, and AI-Based Recommendation Systems",REJECT,Does not provide evidence relevant to the research question.
+Smart Agile Prioritization and Clustering: An AI-Driven Approach for Requirements Prioritization,REJECT,Does not provide evidence relevant to the research question.
+Advances of Deep learning in Breast Cancer Modeling,REJECT,Does not provide evidence relevant to the research question.
+Predicting Heart Failure Early with SVM Technology for Heart Protection,REJECT,Does not provide evidence relevant to the research question.
+How Are Trends in Explainable AI Redefining E-Commerce? From Opaque to Transparent Decisions Through Semantic Analysis,REJECT,Does not provide evidence relevant to the research question.
+"An Iterative PRISMA Review of CNN, Transfer Learning, and GANs for Skin Cancer Classification",REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Trending or Obsolete? A Systematic Review of Facebook-Supported Learning in Higher Education from 2013 to 2022,REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Survey of Techniques for Lung Cancer Diagnosis and Prediction,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Analysis of Machine Learning and Deep Learning Strategies for Identifying Fake Reviews,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning and Audio Signal Processing for Predictive Maintenance: A review,REJECT,Does not provide evidence relevant to the research question.
+Breast Cancer Classification Using ANN and ML Techniques,REJECT,Does not provide evidence relevant to the research question.
+Methods and Techniques of Agentic Software Engineering: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+"Automation of systematic literature reviews: Development of a gold standard of articles in PubMed 2020–2021, a research protocol",REJECT,Does not provide evidence relevant to the use of large language models for literature review automation.
+An Empirical Review of Supervised and Reinforcement Learning Algorithms for Personalized Exoskeleton Robot Training Systems in Neurorehabilitation,REJECT,Does not provide evidence relevant to the research question.
+Study on Online Review Based Consumer sentimental Analysis using Machine Learning Approaches,REJECT,Does not provide evidence relevant to the research question.
+"AI Driven Individual Identification Using Palm Veins: A Systematic Review, Challenges, and Future Perspectives",REJECT,Does not provide evidence relevant to the research question.
+Leveraging Artificial Intelligence for Smart Destination Marketing: The Mediating Role of Data-Driven Consumer Insights on Tourist Satisfaction,REJECT,Does not provide evidence relevant to the research question about large language models for literature review automation.
+Orientation and Decision-Making for Soccer Based on Sports Analytics and AI: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Autism Spectrum Disorder Detection in Children Using Transfer Learning Techniques,REJECT,Does not provide evidence relevant to the research question.
+Applications of Machine Learning in Human Factors and Ergonomics: A Comprehensive Review of Research From the Past Decade,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Role of Machine Learning in Resource Usages and Security Challenges for Cloud Computing: Survey,REJECT,Does not provide evidence relevant to the research question.
+"The Synergy Between Digital Twin, Machine Learning, and Control Technologies in Water Supply Systems: A Critical Literature Review",REJECT,Does not provide evidence relevant to the research question.
+Exploring the Development of Personalizing Learning in Chinese Higher Education: A Systematic Review of Cognitive Evolution Engine by AI,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+"Enhancing Financial Trading Strategies with Pattern Recognition: A Systematic Literature Review of Methods, Trend and Challenge",REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Deep Learning-Based Image Classification Techniques for Predictive Physical Degradation Detection in Cultural Heritage Conservation,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Literature Review of Sentiment Analysis: Growth, Modalities and Techniques",REJECT,Does not provide evidence relevant to the research question.
+Ontology-Guided Hypothesis Generation Using LLMs and Topic Modeling in mHealth Research,MAYBE,Studies large language models but NOT specifically for literature review automation.
+Systematic Review of Swin Transformer Architectures for Medical Image Classification,REJECT,Does not provide evidence relevant to the research question.
+Brain Tumor Classification and Detection Based DL Models: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+"Critical Factors for a Reliable AI in Tutoring Systems on Accuracy, Effectiveness, and Responsibility",REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews automation.
+The Application of Machine Learning in Sentiment Analysis of Social Media and E-commerce: A Review of Methods and Techniques,REJECT,Does not provide evidence relevant to the research question.
+Advancing Cognitive Radio Spectrum Sensing with Deep Learning and Explainable AI: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+A Survey of AI-Driven STIG Automation Techniques in Modern DevSecOps Environments,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Automatic Non-Destructive Classification of Banana Ripeness and Varieties Using Digital Imaging: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of Learning Engagement in Smart Classroom,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Review of Grover's Search Algorithm: Applications and Modifications,REJECT,Does not provide evidence relevant to the research question.
+The Role of Honeypots in Modern Cybersecurity Strategies,REJECT,Does not provide evidence relevant to the research question.
+Blockchain-based Solutions for Cryptocurrency Regulations: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Design and Development of StyleGAN and Recurrent Networks in Visual Art Creation,REJECT,Does not provide evidence relevant to the research question.
+AI-Enhanced Microservice Architecture in the Financial Domain: A Systematic Review of Security and Performance,REJECT,Does not provide evidence relevant to the research question.
+AI-Driven Mixed Reality Tutoring Systems for Industry 4.0 Workforce Training: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Sentiment Analysis Approaches and Techniques,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Deep Learning Techniques for Mango Leaf Disease Detection and Classification,REJECT,Does not provide evidence relevant to the research question.
+Methods and Applications of Artificial Intelligence In Mental Health Care,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning Methods for Fault Diagnosis in AC Microgrids: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Humanoid robot in healthcare: A Systematic Review and Future Research Directions,REJECT,Does not provide evidence relevant to the research question.
+Segmentation and Classification Techniques for Pap Smear Images in Detecting Cervical Cancer: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review Of Lung Cancer Prediction Using Machine Learning Algorithm,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Combinatorial Analysis of Deep Learning and Machine Learning Video Captioning Studies: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Optimization Methods in Skeleton-Based Human Action Recognition,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Systematic Literature Review: Evaluating Effects of Adversarial Attacks and Attack Generation Methods,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Research Opportunity of Insider Threat Detection based on Machine Learning Methods,REJECT,Does not provide evidence relevant to the research question.
+Detecting and Preventing Data Poisoning Attacks on AI Models,REJECT,Does not provide evidence relevant to the research question.
+A Literature Review on Optimizing Content-Based Recommender Systems to Overcome Over-Specialization Problems,REJECT,Does not provide evidence relevant to the research question.
+Beyond Traditional AI: How Generative Models Are Transforming E-Commerce Ecosystems,REJECT,Does not provide evidence relevant to the research question.
+Computer-Vision-Based Multipurpose Artificial Intelligence Assistant for Smart Refrigerators,REJECT,Does not provide evidence relevant to the research question.
+Human-AI Collaboration for System Synthesis in Financial Forecasting: A Feasibility Study,REJECT,Does not provide evidence relevant to the research question.
+Energy-Aware Secure Communication Models for Resource-Constrained IoT Devices: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+The Integration of Artificial Intelligence in the Management of Organizational Change: A Moroccan Perspective,REJECT,Does not provide evidence relevant to the research question.
+ReNIE: Semantic Retrieval and Negative Instances Augmented Information Extraction,REJECT,Does not provide evidence relevant to the research question.
+AI-Driven Mortality Prediction in COVID-19 Patients Using Advanced Feature Selection,REJECT,Does not provide evidence relevant to the research question.
+Integrating Physiological Signals With Technology-Driven Stroke Rehabilitation: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Chapter 7 Big Data analytics in healthcare system: A systematic review approach,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"Surface Electromyography and Artificial Intelligence for Human Activity Recognition—A Systematic Review on Methods, Emerging Trends Applications, Challenges, and Future Implementation",REJECT,Does not provide evidence relevant to the research question.
+Retail Resilience Engine: An Agentic AI Framework for Building Reliable Retail Systems With Test-Driven Development Approach,REJECT,Does not provide evidence relevant to the research question.
+AI and Cost Management: Strategies for Reducing Expenses and Improving Profit Margins in Business,REJECT,Does not provide evidence relevant to the research question.
+A Taxonomy of AI-Based Assessment Educational Technologies,REJECT,Does not provide evidence relevant to the research question.
+Fruit Detection Methods Based on Deep Learning in Agricultural Planting: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Deep Learning and Machine Learning models for Skin Disease Detection.A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence towards Parkinson’s disease Diagnosis: A systematic Review of Contemporary Literature,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Sentiment Analysis in The Malay Language and Its Approach,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence in Content Marketing Strategies for Effective Customer Prospective: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Systematic Review of University Academic Performance Supported by AI-Based Screen Readers,REJECT,Does not provide evidence relevant to the research question.
+Rethinking Pancreatic Cancer Modelling: A Systematic Literature Review of Graph Neural Networks,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Review on Applications of Machine Learning in Healthcare,REJECT,Does not provide evidence relevant to the research question.
+A Roadmap Toward Neurosymbolic Approaches in AI Design,REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature reviews automation.
+A Systematic Review of Data Aggregation using Machine Learning Techniques,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review: The Utilization of Artificial Intelligence in Forensic Odontology,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Recognition and Subconscious Perception Characteristics of Musical Emotions,REJECT,Does not provide evidence relevant to the research question.
+Experiencing Generative AI for Problem Structuring in a Decision-Making,REJECT,Does not provide evidence relevant to the research question.
+Analysis on the Generation Method of the Evaluation Index System for the Operation Test of Weapon Equipment Integrating MLLM/DKG,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Literature Review on Multimodal Machine Learning: Applications, Challenges, Gaps and Future Directions",REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+A Systematic Review of Multi-Class and One-vs-Rest Classification Techniques for Near-Infrared Spectra of Crop Cultivars,REJECT,Does not provide evidence relevant to the research question.
+Deep Analysis of Machine Learning Techniques for the Effective Retrieval of Images Based on Content,REJECT,Does not provide evidence relevant to the research question.
+Exploring the Combined use of Deep Learning and LiDAR Bathymetry Point-Clouds to Enhance Safe Navigability for Maritime Transportation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Adoption of Artificial Intelligence Enabling Value Creation in Business,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Vision on Sentiment Analysis and other AI Applications on Investments Portfolio Optimization,REJECT,Does not provide evidence relevant to the research question.
+Comprehensive Analysis of Machine Learning Techniques in Autism Spectrum Disorder Detection,REJECT,Does not provide evidence relevant to the research question.
+The Role of AI in Transforming Organizational Performance: A Review of Applications in Business Management,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review of AI-Driven Wearable Plant Disease Recognition Systems,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+UAV Hyperspectral Remote Sensing Image Classification: A Systematic Review,REJECT,No reason provided.
+Exploring the Frontiers of Unsupervised Learning Techniques for Diagnosis of Cardiovascular Disorder: A Systematic Review,REJECT,No reason provided.
+An investigation on the role of artificial intelligence in scalable visual data analytics,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+The Role of AI for Smart Environments based on Big Data and IoT Applications,REJECT,Does not provide evidence relevant to the research question.
+Identification of Parkinson’s Disease Through Facial Image Classification: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Machine Learning Approaches and Missing Data Imputation Techniques for Predicting Heart Disease,REJECT,Does not provide evidence relevant to the research question.
+A Novel Machine Learning-Optimized Framework for Systematic Analysis of Foundation Models in Healthcare: Comprehensive Algorithm Optimization With Governance-Driven Predictive Modeling,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Prediction of Lung Disease using Deep Learning Techniques in Chest X-Ray Images: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+"Evaluating Smart Building Features for Fire, Electrical, and Life Safety: A Rapid Human-LLM Framework for Literature Review and Research Mapping",KEEP,Evaluates a hybrid Human-LLM framework for efficiently conducting large-scale literature reviews and gap analysis.
+Advancements and Trends in Non-Factoid Question Answering: A Comprehensive Systematic Literature Review,REJECT,No reason provided.
+Comparative Analysis of Machine Learning and Deep Learning Models for High-Precisior Classification in Cyberattack Detection,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Data Annotation: A Requirements Engineering for Machine Learning Systems Perspective,REJECT,Does not provide evidence relevant to the research question.
+"Machine Learning Algorithm for Malware Detection: Taxonomy, Current Challenges, and Future Directions",REJECT,Does not provide evidence relevant to the research question.
+Noncontact Sensing Techniques for AI-Aided Structural Health Monitoring: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+The influence of predictive maintenance in industry 4.0: A systematic literature review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review on Responsible Multimodal Sentiment Analysis in Marketing Applications,REJECT,Does not provide evidence relevant to the research question.
+Fraud Detection in E-commerce Transactions: A Machine Learning Perspective,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Emerging Approaches to Sugarcane Leaf Disease Classification: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+XTSC-Bench: Quantitative Benchmarking for Explainers on Time Series Classification,REJECT,Does not provide evidence relevant to the research question.
+A Review of Machine Learning Techniques for Brain Cancer Diagnosis,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Maturity Assessment of Appraisal Processes in the AI Age: Ongoing Framework and Measuring Method,REJECT,Does not provide evidence relevant to the research question.
+Identification of Glaucoma Using Deep Learning: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Literature Review on Deep Learning Based Multimodal Facial Expression Recognition: Trends, Gaps, and Future Opportunities",REJECT,Does not provide evidence relevant to the research question.
+"AgentQE-Bench: A Reproducible Evaluation Framework for Agentic AI Reliability, Safety, and ROI in CI/CD Pipelines",REJECT,Does not provide evidence relevant to the research question.
+Automated Leukemia Detection and Classification from Blood Smear Images Using Machine Learning Techniques,REJECT,Does not provide evidence relevant to the research question.
+A Review on The Comparison Between Convolutional Neural Networks and Vision Transformers for Disease Classification in Chest X-Ray,REJECT,Does not provide evidence relevant to the research question.
+NLP-Based Automatic Depression Detection on Social Media: An Overview with a Focus on Arabic-Language Data,REJECT,Does not provide evidence relevant to the research question.
+Cybersecurity of Autonomous Vehicles: A Systematic Literature Review of Adversarial Attacks and Defense Models,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+"Empathy Detection From Text, Audiovisual, Audio or Physiological Signals: A Systematic Review of Task Formulations and Machine Learning Methods",REJECT,Does not provide evidence relevant to the research question.
+Machine Learning for Early Osteosarcoma Detection: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Pap Smear Medical Image Classification Using Deep Learning: A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Enabling Intelligence in Digital Twins Through Semantic Enrichment and Multi-Agent Systems: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Automatic Classification of Body Condition Score of Cows: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Advancing Web-Accessibility: Systematic Review of Machine Learning Approaches for Web Content Summarization and Accessibility for the Visually Impaired,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Literature-Based Assessment of the Impact of Emerging Technologies on Urban Spaces,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Literature Review: Implementation of Technology in Raw Material Components and Production Processes Within the Textile Industry,REJECT,Does not provide evidence relevant to the research question.
+Quantum Machine Learning Applications in the Biomedical Domain: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Utilizing Machine Learning in Medical Diagnosis: Systematic Review and Empirical Analysis,REJECT,Does not provide evidence relevant to the research question.
+Insights into Machine Learning and Deep Learning Approches: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Applied Machine Learning in Geophysics Taxonomy Review Bibliometrics and Trends in Generative AI,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+A Systematic Review of Breast Cancer Prognosis using AI Based Methods,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review on Emerging Technologies, Applications and Challenges in the Internet of Medical Things (IoMT)",REJECT,Does not provide evidence relevant to the research question.
+AI Governance in the Data Collection Phase of Building an AI Model,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Review of Chatbots: Classification, Development, and Their Impact on Tourism",REJECT,Does not provide evidence relevant to the research question.
+"Next-Generation Smart Grid Cybersecurity: A Systematic Review of OT Cyber Threats, AI-Driven Defense, Cyber Deception Techniques, and Emerging Security Strategies",REJECT,Does not provide evidence relevant to the research question regarding large language models aiding in systematic literature reviews.
+Predicting Human Decision-Making for Task Selection in Manufacturing: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review: Development of AI Based Computer Vision Scrap Sorting System for Metal Scrap,REJECT,Does not provide evidence relevant to the research question about large language models aiding in systematic literature reviews.
+Smart Heart: Leveraging SVM for Early and Accurate Heart Failure Detection,REJECT,Does not provide evidence relevant to the research question.
+Application of Feature Selection Algorithms in Energy Power: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Deep Learning Approaches for Detecting Rumors on Social Platforms: A new Detection Model,REJECT,Does not provide evidence relevant to the research question.
+Diabetic Retinopathy Detection from Fundus Images Using Deep Learning with Convolutional Neural Networks,REJECT,Does not provide evidence relevant to the research question.
+From Sensors to Safety: A Systematic Review of IoT Detection Solutions in Construction Management,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Crew Scheduling Problems: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+"A Systematic Review of Machine Learning, Deep Learning, and Natural Language Processing for Sentiment Analysis",REJECT,Does not provide evidence relevant to the research question.
+Enhancing healthcare supply chain resilience through industry 4.0 technologies : A focused systematic literature review,REJECT,Does not provide evidence relevant to the research question.
+An Innovative Hybrid-AI Approach for Biomarker Identification and Drug Discovery in Alzheimer’s Disease,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Systematic Review on Detection of Deepfake Attack using Machine Learning,REJECT,Does not provide evidence relevant to the research question.
+Travel Review-based Recommendation Framework Through Sentiment Analysis and Artificial Intelligence Techniques,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+From Automation to Human-Centric Manufacturing: A Systematic Literature Review on the Transition from Industry 4.0 to Industry 5.0,REJECT,Does not provide evidence relevant to the research question.
+Smart Contract Vulnerability Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Toward Autonomous Vehicles and Machinery in Mill Yards of the Forest Industry: Technologies and Proposals for Autonomous Vehicle Operations,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Recruitment 4.0: A Conceptual Framework Integrating AI and Social Media for Intelligent Talent Acquisition,REJECT,Does not provide evidence relevant to the research question.
+"Exploring the Context of Industry 4.0, Continuous Processes, and Mining Industry: A Systematic Literature Review and Research Directions",REJECT,Does not provide evidence relevant to the research question regarding large language models and systematic literature review automation.
+A Systematic Review of Ml in Its: a Taxonomy From Traditional Models to Federated Learning,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic Review on Real-Time Students Behavior Monitoring using Machine Learning,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Literature Review of AI Models for Medical Text Processing with Comparative Evaluation of Selected Transformers,REJECT,Does not provide evidence relevant to the research question.
+Techniques of Machine Learning to Eliminate Meteorological Dependencies in Solar Power Forecasting in Ecuador: Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Academic Performance Prediction Using Machine Learning: A Comprehensive & Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+"Systematic Literature Review on Wearable Digital Forensics: Acquisition Methods, Analysis Techniques, Tools, and Future Directions",REJECT,Does not provide evidence relevant to the research question.
+Generating User Experience Based on Personas with AI Assistants,REJECT,Does not provide evidence relevant to the research question.
+Natural Language Processing in the Context of Cancer: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Artificial and Generative Intelligence for Rare Neurodevelopmental Disorders: A Systematic Review and Gap-Driven HSAD Framework Proposal,REJECT,Does not provide evidence relevant to the research question regarding large language models aiding in systematic literature reviews.
+"Artificial Intelligence-Powered Agriculture: Bridging Data, Automation, and Sustainability",REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Review of Anomaly Detection Techniques for Insider Threat Identification,REJECT,Does not provide evidence relevant to the research question.
+"A Systematic Literature Review on Multimodal Sentiment Analysis Trends, Challenges and Opportunities",REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+A Systematic Literature Review on Phishing Email Detection Using Natural Language Processing Techniques,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Techniques for Sentiment Analysis of COVID-19-Related Twitter Data,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Information Extraction From Blood Test PDFs: Systematic Review and Case Study,REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Review on Skin Lesion Analysis and Prognostic Modeling using Deep Learning,REJECT,Does not provide evidence relevant to the research question.
+Integrating SmartPLS-Based Structural Modeling for Predictive Machine Learning in Retail Customer Behavior,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Generative AI and the Future of Design Education:A Systematic Review of Lecturer Perspectives in the Digital Transformation Era,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+A Systematic Review of Deep Learning Algorithms for Non-Alcoholic Fatty Liver Disease,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review on Machine Learning Techniques for Heart Disease Prediction,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Breast Cancer Diagnosis and Breast-Conserving Surgery Decision System Based on CNN and Random Forest Learning,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+AI Regulation for Ecuador,REJECT,Does not provide evidence relevant to the research question.
+Ransomware Classification: A Comparative Analysis of ML Algorithms,REJECT,Does not provide evidence relevant to the research question.
+Wheeled-Robot Navigation in Harsh Environments Using Deep Reinforcement Learning—Systematic Literature Review and Taxonomy,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Machine Learning DevOps,REJECT,Does not provide evidence relevant to the research question.
+A Comprehensive Usage of AI in Prevention of Social Engineering Attack,REJECT,Does not provide evidence relevant to the research question.
+A First Look at Conventional Commits Classification,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence to Improve Early Detection of Breast Cancer: A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review on Artificial Intelligence Techniques for Early Polycystic Ovary Syndrome Diagnosis,REJECT,Does not provide evidence relevant to the research question.
+Cognitive Security Risks and Countermeasures of Generative Artificial Intelligence in Education Management,REJECT,Does not provide evidence relevant to the research question.
+Digital Marketing and Social Media in Tourism: A Review of Past Development and Current Trends,REJECT,Does not provide evidence relevant to the research question.
+Representations for the Procedural Content Generation of Puzzle Game Instances: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Survey of Data-Driven and Knowledge-Aware eXplainable AI,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning-Based Fuzz Testing Techniques: A Survey,REJECT,Does not provide evidence relevant to the research question.
+Cancer Detection: A Review Using Fuzzy Based Learning System,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Systematic review on AI techniques in detection and navigation of agricultural machines and robots,REJECT,Does not provide evidence relevant to the research question.
+Innovative Trends and Techniques in Advanced Regression Analysis,REJECT,Does not provide evidence relevant to the research question.
+Natural Language Processing for Arabic Sentiment Analysis: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+E-Recruitment with AI in GHRM for Corporate University Sustainability to Improve Organization Performance: Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Depression Detection from Social Media Platforms: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Data Lakehouse for Time Series Data: A Systematic Literature Review,REJECT,No reason provided.
+The Convergence of Emerging Technologies and AI-Driven Autonomous Cybersecurity in Smart Digital Ecosystems,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Does computational thinking really have an impact on academic performance? A systematic review,REJECT,Does not provide evidence relevant to the research question.
+Advancements in Digitalization and Automation in the Construction Industry towards Sustainable Infrastructure: Present and Future Perspectives,REJECT,Does not provide evidence relevant to the research question regarding large language models and literature review automation.
+"Multimodal Information Extraction:A Systematic Review of Subtask, Modal Types and Applications Based on Deep Learning in Banking Sector",REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review of Transfer Learning for Eye Tracking,REJECT,Does not provide evidence relevant to the research question.
+"ML-based Fuzzing for Vulnerability Detection: Methods, Benchmarks, and Open Challenges-A Review",REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Exploration of EEG-Based Depression Biomarkers Identification Techniques and Their Applications: A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+AI-Based Epileptic Seizure Detection and Prediction in Internet of Healthcare Things: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Exploring Machine Learning for Semiconductor Process Optimization: A Systematic Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Quantum Machine Learning in Disease Detection and Prediction: a survey of applications and future possibilities,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Unraveling the Consequences of unethical act of use of Artificial Intelligence: A Systematic Review and Meta-Analysis,REJECT,Does not provide evidence relevant to the research question.
+Classification framework for vehicle routing problems,REJECT,No reason provided.
+Device-Free Human Activity Recognition: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models automating systematic literature reviews.
+AI-Powered IT Project Management: Analyzing the Effectiveness of Advanced Project Management Tools to Ensure Project Efficiency,REJECT,Does not provide evidence relevant to the research question.
+Context-Aware IoT Models for Detecting Dangerous Scenarios-A Systematic Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Implementing Agentic AI Into ERP Software,REJECT,Does not provide evidence relevant to the research question.
+Safe Search and Rescue Operations Based on Autonomous Robots: A Systematic Review of the General System Architecture,REJECT,Does not provide evidence relevant to the research question.
+Applications of Intelligent Image Recognition Technology in Modern Security Inspection and the Evolution of Screening Equipment,REJECT,Does not provide evidence relevant to the research question.
+Effect of Process Automation to the HRD Management in Telecommunications/ICT Industry,REJECT,Does not provide evidence relevant to the research question.
+Data Imbalance Handling in Facial Expression Recognition: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Advances in Plant Leaf Disease Diagnostics: A Systematic Review of Transfer Learning and Generative Adversarial Networks,REJECT,Does not provide evidence relevant to the research question.
+SECite: Analyzing and Summarizing Citations in Software Engineering Literature,REJECT,Does not provide evidence relevant to the research question about automating systematic literature reviews using large language models.
+Automated Cavity Detection and Classification Using Deep Learning,REJECT,Does not provide evidence relevant to the research question.
+Improving Inference Time in Diabetic Retinopathy—Recent Trends and Future Directions,REJECT,Does not provide evidence relevant to the research question.
+"Cyber Security Integration with Smart New Age Sustainable Startup Business, Risk Management, Automation and Scaling System for Entrepreneurs: An Artificial Intelligence Approach",REJECT,Does not provide evidence relevant to the research question.
+"Exploring the Landscape of Intrinsic Plagiarism Detection: Benchmarks, Techniques, Evolution, and Challenges",REJECT,Does not provide evidence relevant to the research question.
+Machine Learning for Structure Determination in Single-Particle Cryo-Electron Microscopy: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+"Applications of AI-Enabled Deception Detection Using Video, Audio, and Physiological Data: A Systematic Review",REJECT,Does not provide evidence relevant to the research question.
+"Comprehensive Bibliographic Survey and Forward-Looking Recommendations for Software Defect Prediction: Datasets, Validation Methodologies, Prediction Approaches, and Tools",REJECT,Does not provide evidence relevant to the research question.
+Co-Pilot for Project Managers: Developing a PDF-Driven AI Chatbot for Facilitating Project Management,REJECT,Does not provide evidence relevant to the research question.
+Designing Bike-Sharing Systems Supported by Data: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Literature Review: Diagnosing Pneumonia Through X-Ray Images Using Deep Learning Approach,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Beyond Boundaries: A Machine Learning and Text Mining Approach to Mapping Corporate Entrepreneurship Research,REJECT,Does not provide evidence relevant to the research question.
+ChatGPT Based Best Practices for Pair Programming,REJECT,Does not provide evidence relevant to the research question.
+Making Sense of Communities: A Survey on XAI Techniques in Graph Community Detection,REJECT,Does not provide evidence relevant to the research question.
+Review of Dissolved Gas Analysis (Dga) for Transformer Fault Detection from Standards to Ai,REJECT,Does not provide evidence relevant to the research question.
+Industry 5.0 Readiness in the Sri Lankan Apparel Industry: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+A Systematic Review of Pretrained Models in Automated Essay Scoring,REJECT,Does not provide evidence relevant to the research question on large language models helping automate systematic literature reviews.
+Driving Toward Inclusion: A Systematic Review of AI-Powered Accessibility Enhancements for People With Disability in Autonomous Vehicles,REJECT,No reason provided.
+Meta-heuristic algorithms-based feature selection for breast cancer diagnosis: A systematic review,REJECT,Does not provide evidence relevant to the research question.
+Identifying Factors That Impact Levels of Automation in Autonomous Systems,REJECT,Does not provide evidence relevant to the research question.
+Detection of Phishing and User Awareness Training in Information Security: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Classification Techniques for Disease Detection in Plants: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning for Predicting Drug Resistance in Tuberculosis: A Systematic Review of Model Performance and Clinical Applications,REJECT,Does not provide evidence relevant to the research question about large language models aiding in systematic literature reviews.
+Application of Machine Learning in Stroke Prediction: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Social Media Sentiment Analysis: Analyzing the Impact of Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question.
+A Machine Learning Framework for Optimizing Public Service Delivery on Social Media in Oman,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Machine Learning Approaches for Event Detection and Credibility Analysis in the Digital Information Environment: A Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Recognition of Parkinson's Disease Utilizing Machine Learning,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Study of traditional and modern methods for diagnosing mycetoma: the case of grain culture - A systematic review,REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+Student Retention Using Educational Data Mining and Predictive Analytics: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+An Experimental Study and Performance Analysis of Supervised Machine Learning Algorithms for Prognosis of Chronic Kidney Disease,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+Unveiling the Retention Puzzle for Optimizing Employee Engagement and Loyalty Through Analytics-Driven Performance Management: A Systematic Literature Review,REJECT,No reason provided.
+Toward Agency in Human–AI Collaboration,REJECT,Does not provide evidence relevant to the research question.
+The Construction of Knowledge Graphs in the Field of Education under the Perspective of Artificial Intelligence,REJECT,Does not provide evidence relevant to the research question.
+Overcoming Challenge of Yeild Capacity: Machine Learning Approach Towards Precision Agriculture,REJECT,Does not provide evidence relevant to the research question.
+"Hypernymy Relation in NLP: Tasks, Approaches, Resources, and Future Directions—A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question regarding large language models automating systematic literature reviews.
+ML-Based Early Warning Systems for ERP-Integrated Loan Portfolios,REJECT,Does not provide evidence relevant to the research question.
+Machine/Deep Learning for Software Engineering: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+Neural Network to detect Cervical Cancer early using Pap smears Images,REJECT,Does not provide evidence relevant to the research question.
+A Literature Review of AI-Driven Cloud Computing,REJECT,Does not provide evidence relevant to the research question.
+CA-HIL: A Competency-Aware Framework for Bridging Automation and Human Expertise in Data Science Projects,REJECT,Does not provide evidence relevant to the research question.
+When and How Do Smart Learning Environments Intervene? A Classification Framework for Context-Aware Learning,REJECT,Does not provide evidence relevant to the research question.
+Adaptive Learning Models for Personalized Literary Education: A Hybrid AI Approach,REJECT,Does not provide evidence relevant to the research question.
+A Review on Robustness of Deception Detection System Based on Eye Movement Features,REJECT,Does not provide evidence relevant to the research question.
+Disordered Speech Recognition (Misarticulation) Using Similarity Algorithms,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning-Based Opinion Spam Detection: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question regarding large language models helping automate systematic literature reviews.
+A Systematic Review of Rare Events Detection Across Modalities Using Machine Learning and Deep Learning,REJECT,Does not provide evidence relevant to the research question.
+A Survey on Advanced Text Recognition and Projection in Augmented Reality,REJECT,Does not provide evidence relevant to the research question.
+Artificial Intelligence Technologies And Enterprise Innovation Performance: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Approaches to Neuroimaging Data for Early Alzheimer's Disease Detection with Emphasis on Convolutional Neural Networks' Superior Performance,REJECT,Does not provide evidence relevant to the research question about large language models helping automate systematic literature reviews.
+A Systematic Review of Urban Flooding Prediction Models based on deep learning: Current Trends and Future Directions,REJECT,Does not provide evidence relevant to the research question.
+Adversarial Shadows in Digital Forensics: New Insights Into File Fragment Classification Vulnerabilities and Defenses,REJECT,Does not provide evidence relevant to the research question.
+Harnessing Deep Learning For Thyroid Disease Detection: A Systematic Review,REJECT,Does not provide evidence relevant to the research question.
+"The Generative AI Landscape in Education: Mapping the Terrain of Opportunities, Challenges, and Student Perception",REJECT,Does not provide evidence relevant to the research question.
+A Threat Intelligence Event Extraction Conceptual Model for Cyber Threat Intelligence Feeds,REJECT,Does not provide evidence relevant to the research question.
+The Use of Machine Learning to Forecast Financial Performance: A Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Heart Rate Variability Measurement to Assess Work-Related Stress of Physical Workers in Manufacturing Industries - Protocol for a Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question about large language models aiding in automating systematic literature reviews.
+Non-Invasive Hemoglobin prediction: A machine learning approach,REJECT,Does not provide evidence relevant to the research question.
+Towards a Nuanced Sentiment Analysis: A Novel Hybrid Approach to Aspect-Based Insights,REJECT,Does not provide evidence relevant to the research question.
+"Technological Transformations: A Comprehensive Review of AI, IoT, VR, AR, and Emerging Technologies in Diverse Industries",REJECT,Does not provide evidence relevant to the research question.
+Intelligent Model-Driven Engineering for IoT: Challenges and Future Directions,REJECT,Does not provide evidence relevant to the research question.
+"The Role of Generative AI in Audiovisual Production: Opportunities, Limitations and Emerging Workflows",REJECT,No reason provided.
+Advancements in Deep Learning: A Systematic Review of its Techniques and Methodologies,REJECT,Does not provide evidence relevant to the research question.
+"MLOps Components, Tools, Process, and Metrics: A Systematic Literature Review",REJECT,Does not provide evidence relevant to the research question.
+Large (Vision) Language Models for Autonomous Vehicles: Current Trends and Future Directions,REJECT,Does not provide evidence relevant to the research question.
+Challenges in Rendering Arabic Text to English Using Machine Translation: A Systematic Literature Review,REJECT,Does not provide evidence relevant to the research question.
+Machine Learning Techniques of Predicting Student's Performance,REJECT,Does not provide evidence relevant to the research question.
+AI-Assisted Transformation of the Two-Hemisphere Model into Structured IT Project Backlog,REJECT,Does not provide evidence relevant to the research question.
